@@ -4,49 +4,41 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Engineering Capabilities — Konxis Engineering</title>
-<link rel="canonical" href="https://www.konxis.com/capabilities.html">
 <meta name="description" content="Failure investigation, advanced structural analysis, verification &amp; validation, fatigue and damage tolerance, dynamics, vibration and stability, composites and product engineering.">
+<link rel="canonical" href="https://www.konxis.com/capabilities.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Xmind:wght@400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="editorial.css">
+<link rel="stylesheet" href="brand.css">
+<link rel="icon" href="assets/konxis-mark.svg" type="image/svg+xml">
+<script src="main.js" defer></script>
 </head>
-<body>
+<body class="editorial">
 
 <!-- Skip link -->
-<a class="skip-link" href="#main" style="position:absolute;left:-999px;top:auto;width:1px;height:1px;overflow:hidden;z-index:1000">Skip to main content</a>
+<a class="skip-link" href="#main">Skip to main content</a>
 
 <header class="header">
   <div class="header__inner">
     <a class="wordmark" href="index.html" aria-label="Konxis Engineering — home">
-      <svg class="wordmark__mark" width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
-        <line x1="4.5" y1="3" x2="4.5" y2="23" stroke="#17191C" stroke-width="1.4"/>
-        <line x1="4.5" y1="3" x2="22" y2="13" stroke="#17191C" stroke-width="1.4"/>
-        <line x1="4.5" y1="23" x2="22" y2="13" stroke="#285B78" stroke-width="1.4"/>
-        <circle cx="13.2" cy="8" r="1.8" fill="#17191C"/>
-      </svg>
+      <img class="wordmark__mark" src="assets/konxis-mark.svg" width="36" height="36" alt="">
       <span class="wordmark__text">Konxis<small>Engineering</small></span>
     </a>
-    <nav class="nav" aria-label="Primary">
+
+    <button class="nav-toggle" type="button" aria-controls="primary-nav" aria-expanded="false"><span>Menu</span><span class="nav-toggle__bars" aria-hidden="true"></span></button>
+
+    <nav class="nav" id="primary-nav" aria-label="Primary">
       <a href="index.html">Home</a>
-      <a href="capabilities.html">Capabilities</a>
+      <a href="capabilities.html" class="is-active" aria-current="page">Capabilities</a>
       <a href="industries.html">Industries</a>
       <a href="case-studies.html">Case Studies</a>
       <a href="insights.html">Insights</a>
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
-      <a class="btn btn--primary nav__cta" href="contact.html#intake-form">Discuss an Engineering Problem</a>
+      <a class="btn btn--primary nav__cta" href="contact.html#intake-form">Discuss a problem</a>
     </nav>
-    <div class="header__cta">
-      <a class="btn btn--primary" href="contact.html#intake-form">Discuss an Engineering Problem</a>
-    </div>
-    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
-      <svg width="18" height="14" viewBox="0 0 18 14" aria-hidden="true">
-        <line x1="0" y1="1" x2="18" y2="1" stroke="currentColor" stroke-width="1.5"/>
-        <line x1="0" y1="7" x2="18" y2="7" stroke="currentColor" stroke-width="1.5"/>
-        <line x1="0" y1="13" x2="18" y2="13" stroke="currentColor" stroke-width="1.5"/>
-      </svg>
-    </button>
   </div>
 </header>
 
@@ -55,12 +47,12 @@
 <section class="page-head">
   <div class="wrap">
     <span class="eyebrow">Capabilities</span>
-    <h1 class="display-page">Engineering analysis for problems that are difficult to answer with routine methods</h1>
+    <h1 class="display-page">Analysis for difficult mechanical problems.</h1>
     <p class="lede mt4">When a product is failing, a simulation is inconclusive, a design is close to its limit, or an engineering team needs confidence before making a change, the first question is not <strong>&ldquo;Which software should we use?&rdquo;</strong></p>
     <p class="statement mt4">It is: what do we need to understand or prove?</p>
     <p class="body mt4">Konxis Engineering helps manufacturers and engineering teams answer difficult mechanical questions through failure investigation, structural analysis, verification and validation, dynamics, and analysis-led product improvement.</p>
     <p class="body mt2">The method is chosen around the physics and the decision — not around a particular solver.</p>
-    <div class="btn-row"><a class="btn btn--primary" href="contact.html#intake-form">Discuss an Engineering Problem</a></div>
+    <div class="btn-row"><a class="btn btn--primary" href="contact.html#intake-form">Discuss a problem</a></div>
   </div>
 </section>
 
@@ -74,7 +66,7 @@
     <div class="prow mt6">
       <div>
         <span class="idx">A</span>
-        <h3 class="h-subsection mt2">A product is failing</h3>
+        <h3 class="h-subsection mt2">A part keeps failing</h3>
         <p class="caption mt2">Cracks, unexpected deformation, premature damage or repeated component failures need more than a stress plot.</p>
       </div>
       <div>
@@ -84,14 +76,14 @@
           <li>Fatigue cracking · Structural failure · Unexpected yielding</li>
           <li>Deformation · Joint problems · Load-path issues</li>
         </ul>
-        <p class="mt3"><a class="arrow-link" href="contact.html">Start an investigation <span aria-hidden="true">→</span></a></p>
+        <p class="mt3"><a class="field-text-link" href="mechanical-failure-analysis.html">Explore mechanical failure analysis</a></p>
       </div>
     </div>
 
     <div class="prow">
       <div>
         <span class="idx">B</span>
-        <h3 class="h-subsection mt2">An analysis result is difficult to trust</h3>
+        <h3 class="h-subsection mt2">Our simulation results disagree</h3>
         <p class="caption mt2">The model runs, but the result does not give the team enough confidence to make a decision.</p>
       </div>
       <div>
@@ -101,14 +93,14 @@
           <li>Unexpected FEA results · Poor correlation with test · Model review</li>
           <li>Convergence concerns · Uncertain boundary conditions · Conflicting results</li>
         </ul>
-        <p class="mt3"><a class="arrow-link" href="contact.html">Review an analysis <span aria-hidden="true">→</span></a></p>
+        <p class="mt3"><a class="field-text-link" href="fea-model-review.html">Explore FEA model review</a></p>
       </div>
     </div>
 
     <div class="prow">
       <div>
         <span class="idx">C</span>
-        <h3 class="h-subsection mt2">A design needs to perform better</h3>
+        <h3 class="h-subsection mt2">We need to check a design before release</h3>
         <p class="caption mt2">A product may need to be lighter, stronger, more durable, more stable or more reliable without simply adding material.</p>
       </div>
       <div>
@@ -118,14 +110,14 @@
           <li>Weight reduction · Strength improvement · Durability</li>
           <li>Structural redesign · Manufacturability · Performance improvement</li>
         </ul>
-        <p class="mt3"><a class="arrow-link" href="contact.html#intake-form">Discuss a redesign <span aria-hidden="true">→</span></a></p>
+        <p class="mt3"><a class="field-text-link" href="case-studies.html#cam-follower">See a design screening example</a></p>
       </div>
     </div>
   </div>
 </section>
 
 <!-- =============================================== Core capabilities -->
-<section class="section" style="background:#EFEDE7;border-top:1px solid var(--line)">
+<section class="section" style="background:var(--paper-2);border-top:1px solid var(--line)">
   <div class="wrap">
     <span class="eyebrow">Core engineering capabilities</span>
     <h2 class="h-section">Six areas of specialist work</h2>
@@ -379,7 +371,7 @@
 </section>
 
 <!-- ======================================= Internal CAE teams -->
-<section class="section" style="background:#EFEDE7;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+<section class="section" style="background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
   <div class="wrap">
     <span class="eyebrow">Working alongside teams</span>
     <h2 class="h-section">When you already have an internal CAE team</h2>
@@ -452,19 +444,14 @@
     <div class="footer__top">
       <div class="footer__brand">
         <a class="wordmark" href="index.html">
-          <svg class="wordmark__mark" width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
-            <line x1="4.5" y1="3" x2="4.5" y2="23" stroke="#FFFFFF" stroke-width="1.4"/>
-            <line x1="4.5" y1="3" x2="22" y2="13" stroke="#FFFFFF" stroke-width="1.4"/>
-            <line x1="4.5" y1="23" x2="22" y2="13" stroke="#7FA9C4" stroke-width="1.4"/>
-            <circle cx="13.2" cy="8" r="1.8" fill="#FFFFFF"/>
-          </svg>
+          <img class="wordmark__mark" src="assets/konxis-mark.svg" width="36" height="36" alt="">
           <span class="wordmark__text">Konxis<small>Engineering</small></span>
         </a>
         <p class="footer__tagline">Advanced engineering analysis for difficult mechanical problems.</p>
         <p class="footer__tagline" style="margin-top:8px">Ahmedabad, India · Working across India.</p>
       </div>
       <div>
-        <h3>Navigate</h3>
+        <h4>Navigate</h4>
         <ul>
           <li><a href="capabilities.html">Capabilities</a></li>
           <li><a href="industries.html">Industries</a></li>
@@ -475,7 +462,7 @@
         </ul>
       </div>
       <div>
-        <h3>Contact</h3>
+        <h4>Contact</h4>
         <ul>
           <li><a href="mailto:consult@konxis.com">consult@konxis.com</a></li>
           <li>Ahmedabad, India</li>
@@ -489,12 +476,11 @@
         <a href="terms.html">Terms of Engagement</a>
         <span>© 2026 Konxis Engineering</span>
       </div>
-      <span class="mono" style="color:#9AA1A7">Engineering judgement before engineering theatre</span>
     </div>
     <p class="footer__note">All information exchanged in connection with an enquiry is treated as confidential and is not disclosed to third parties without consent. Case studies are labelled by evidence status: synthetic studies and literature-informed reconstructions use illustrative inputs and are not presented as completed client results. Konxis provides engineering analysis and technical support; it is not a certification or regulatory authority.</p>
   </div>
 </footer>
 
-<script src="main.js"></script>
+
 </body>
 </html>

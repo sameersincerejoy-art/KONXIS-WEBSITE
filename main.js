@@ -1,139 +1,157 @@
-/* Konxis Engineering — minimal site behaviour */
-(function () {
-  "use strict";
+"use strict";
 
-  // Header: subtle opacity change on scroll
-  var header = document.querySelector(".header");
-  if (header) {
-    var onScroll = function () {
-      if (window.scrollY > 8) {
-        header.classList.add("is-scrolled");
-      } else {
-        header.classList.remove("is-scrolled");
-      }
-    };
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
+document.documentElement.classList.add("has-js");
+
+const menuButton = document.querySelector(".nav-toggle");
+const menu = document.querySelector("#primary-nav");
+
+if (menuButton && menu) {
+  const compactHeader = window.matchMedia("(max-width: 760px)");
+  const menuIsOpen = () => menuButton.getAttribute("aria-expanded") === "true";
+
+  function setMenu(open, restoreFocus = false) {
+    menu.classList.toggle("is-open", open);
+    menuButton.setAttribute("aria-expanded", String(open));
+    menuButton.firstElementChild.textContent = open ? "Close" : "Menu";
+    if (restoreFocus) menuButton.focus();
   }
 
-  // Mobile navigation
-  var toggle = document.querySelector(".nav-toggle");
-  var nav = document.querySelector(".nav");
-  var header = document.querySelector(".header");
-  if (toggle && nav) {
-    // Expand/collapse
-    toggle.addEventListener("click", function () {
-      var open = nav.classList.toggle("is-open");
-      toggle.setAttribute("aria-expanded", open ? "true" : "false");
-    });
-    // Close on Escape key
-    document.addEventListener("keydown", function (e) {
-      if (e.key === "Escape" && nav.classList.contains("is-open")) {
-        nav.classList.remove("is-open");
-        toggle.setAttribute("aria-expanded", "false");
-        if (toggle) toggle.focus();
-      }
-    });
-    // Close on outside click
-    document.addEventListener("click", function (e) {
-      if (e.target === toggle || e.target.closest(".nav-toggle")) return;
-      if (nav.classList.contains("is-open") && e.target !== nav && !e.target.closest(".nav")) {
-        nav.classList.remove("is-open");
-        toggle.setAttribute("aria-expanded", "false");
-      }
-    });
-    // Set initial aria-controls
-    toggle.setAttribute("aria-controls", "primary-nav");
-    nav.setAttribute("id", "primary-nav");
+  menuButton.addEventListener("click", () => setMenu(!menuIsOpen()));
+  compactHeader.addEventListener("change", () => setMenu(false));
+  menu.addEventListener("click", (event) => {
+    if (menuIsOpen() && event.target.closest("a")) setMenu(false, true);
+  });
+  document.addEventListener("click", (event) => {
+    if (menuIsOpen() && !event.target.closest(".header")) setMenu(false);
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && menuIsOpen()) setMenu(false, true);
+  });
+  document.addEventListener("focusin", (event) => {
+    if (menuIsOpen() && !event.target.closest(".header")) setMenu(false);
+  });
+}
+
+if (location.pathname === "/case-studies.html" && /^#case-\d+$/i.test(location.hash)) {
+  history.replaceState(null, "", location.pathname + location.search);
+}
+
+// Store campaign labels for this tab and attach them only to a submitted enquiry.
+const campaignKeys = ["utm_source", "utm_medium", "utm_campaign"];
+const campaignStorageKey = "konxis-campaign";
+let campaign = {};
+try {
+  campaign = JSON.parse(sessionStorage.getItem(campaignStorageKey) || "{}") || {};
+} catch {
+  // Form submission still works when browser storage is unavailable.
+}
+
+const query = new URLSearchParams(location.search);
+if (query.get("utm_source")) {
+  campaign = Object.fromEntries(campaignKeys.flatMap((key) => {
+    const value = query.get(key)?.trim().slice(0, 100);
+    return value && /^[a-z0-9 _.-]+$/i.test(value) ? [[key, value]] : [];
+  }));
+  try {
+    sessionStorage.setItem(campaignStorageKey, JSON.stringify(campaign));
+  } catch {
+    // Keep campaign labels on this page when storage is unavailable.
+  }
+}
+
+const form = document.getElementById("intake-form");
+if (form) {
+  const status = document.getElementById("form-status");
+  const submit = form.querySelector('[type="submit"]');
+  const fields = form.querySelector(".enquiry-fields");
+  let submissionKey;
+
+  function checkWhitespace(field) {
+    field.setCustomValidity(field.value && !field.value.trim() ? "Enter a value other than spaces." : "");
   }
 
-  // Engineering intake form: validate, then compose an email to Konxis.
-  var form = document.getElementById("intake-form");
-  if (form) {
-    var status = document.getElementById("form-status");
-    var EMAIL = "consult@konxis.com";
+  function showStatus(message, isError = false) {
+    status.toggleAttribute("data-error", isError);
+    status.textContent = message;
+  }
 
-    var setStatus = function (msg, isError, invalidEl) {
-      if (!status) return;
-      status.textContent = msg;
-      status.style.color = isError ? "#8A5318" : "#285B78";
-      if (invalidEl) {
-        invalidEl.setAttribute("aria-invalid", "true");
-        var described = invalidEl.getAttribute("aria-describedby");
-        if (!described) {
-          invalidEl.setAttribute("aria-describedby", "form-status");
-        }
-      }
-    };
+  submit.disabled = false;
+  form.addEventListener("input", (event) => {
+    if (event.target.required) checkWhitespace(event.target);
+    submissionKey = undefined;
+    showStatus("");
+  });
 
-    form.addEventListener("submit", function (e) {
-      e.preventDefault();
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    if (submit.disabled) return;
+    form.querySelectorAll("[required]").forEach(checkWhitespace);
+    if (!form.reportValidity()) return;
 
-      // Required-field validation
-      var missing = [];
-      var firstInvalid = null;
-      Array.prototype.forEach.call(form.querySelectorAll("[required]"), function (el) {
-        el.style.borderColor = "";
-        var ok = el.value.trim() !== "";
-        if (ok && el.type === "email") {
-          ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(el.value.trim());
-        }
-        if (!ok) {
-          el.style.borderColor = "#B7792B";
-          if (!firstInvalid) firstInvalid = el;
-          missing.push(el.name);
-        }
+    const data = Object.fromEntries(new FormData(form));
+    submissionKey ??= globalThis.crypto?.randomUUID?.();
+    submit.disabled = fields.disabled = true;
+    form.setAttribute("aria-busy", "true");
+    showStatus("Sending your enquiry…");
+    try {
+      const response = await fetch(form.action, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ...data, campaign, submissionKey }),
+        signal: AbortSignal.timeout(12000),
       });
-
-      if (missing.length) {
-        setStatus("Please complete: " + missing.join(" · "), true, firstInvalid);
-        if (firstInvalid) {
-          firstInvalid.focus();
-        }
+      const result = await response.json().catch(() => null);
+      if (!response.ok || result?.ok !== true) {
+        showStatus(result?.message || "The enquiry could not be sent. Your details are still here. Please try again or email Konxis.", true);
         return;
       }
 
-      // Build the enquiry
-      var data = new FormData(form);
-      var lines = [];
-      var evidence = [];
-      data.forEach(function (val, key) {
-        if (key === "Evidence") {
-          evidence.push(val);
-        } else if (typeof val === "string" && val.trim() !== "") {
-          lines.push(key + ":\n" + val.trim() + "\n");
-        }
-      });
-      if (evidence.length) {
-        lines.push("Evidence already available:\n" + evidence.map(function (v) { return " - " + v; }).join("\n") + "\n");
-      }
-
-      var subject = "Engineering enquiry — " + (data.get("Company") || data.get("Name") || "Konxis website");
-      var body = lines.join("\n") + "\n---\nSent from the Konxis Engineering contact form";
-      var mailto = "mailto:" + EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
-
-      setStatus("Opening your email client with the enquiry prepared for " + EMAIL + ". If nothing opens, email us directly.", false);
-      window.location.href = mailto;
-    });
-  }
-
-  // Legacy case-study anchors (#case-NN) no longer exist. If an old link
-  // lands here, clear the fragment rather than leaving the visitor stranded.
-  if (/^#case-\d+$/i.test(window.location.hash)) {
-    if (window.history && window.history.replaceState) {
-      window.history.replaceState(null, "", window.location.pathname + window.location.search);
-    }
-    window.scrollTo(0, 0);
-  }
-
-  // Mark the active nav item from the current page path
-  var here = (window.location.pathname.split("/").pop() || "index.html").toLowerCase();
-  if (here === "") here = "index.html";
-  Array.prototype.forEach.call(document.querySelectorAll(".nav a[href]"), function (a) {
-    var target = a.getAttribute("href").split("#")[0].toLowerCase();
-    if (target === here) {
-      a.classList.add("is-active");
-      a.setAttribute("aria-current", "page");
+      form.reset();
+      form.querySelector(".enquiry-optional").open = false;
+      submissionKey = undefined;
+      showStatus(result.preview
+        ? "Preview successful. This test did not send an email."
+        : "Your enquiry was sent to Konxis. The team will reply by email.");
+    } catch {
+      showStatus("We could not confirm delivery. Your details are still here. Please try again or email Konxis.", true);
+    } finally {
+      submit.disabled = fields.disabled = false;
+      form.removeAttribute("aria-busy");
     }
   });
-})();
+}
+
+// Scroll animations follow the native page position, including touch and keyboard input.
+const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+const heroPlate = document.querySelector(".field-hero__plate");
+
+if (heroPlate && !reducedMotion.matches) {
+  let plateFrame = 0;
+  const updatePlate = () => {
+    plateFrame = 0;
+    const bounds = heroPlate.getBoundingClientRect();
+    const progress = Math.max(0, Math.min(1, (window.scrollY / bounds.height - .08) / .47));
+    heroPlate.style.setProperty("--plate-reveal", progress.toFixed(3));
+  };
+  window.addEventListener("scroll", () => {
+    if (!reducedMotion.matches && !plateFrame && heroPlate.getBoundingClientRect().bottom > 0) {
+      plateFrame = requestAnimationFrame(updatePlate);
+    }
+  }, { passive: true });
+}
+
+if ("IntersectionObserver" in window && !reducedMotion.matches) {
+  const revealObserver = new IntersectionObserver((entries) => {
+    for (const { target, isIntersecting } of entries) {
+      if (!isIntersecting) continue;
+      target.classList.add("is-revealed");
+      revealObserver.unobserve(target);
+    }
+  }, { rootMargin: "0px 0px 4% 0px" });
+
+  document.querySelectorAll("[data-reveal]").forEach((element) => {
+    if (element.getBoundingClientRect().top < window.innerHeight) return;
+    element.classList.add("will-reveal");
+    revealObserver.observe(element);
+  });
+}
