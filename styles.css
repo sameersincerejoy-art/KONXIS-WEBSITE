@@ -5,17 +5,18 @@
 
 :root {
   /* Colour */
-  --paper: #F5F4F0;
-  --paper-2: #EFEDE7;
-  --graphite: #17191C;
-  --graphite-soft: #555B60;
-  --line: #D8D5CD;
-  --line-dark: #2E3237;
-  --blue: #285B78;
-  --blue-deep: #1E465D;
+  --paper: #f5f6f3;
+  --paper-2: #e9eeeb;
+  --graphite: #111d23;
+  --graphite-soft: #45545a;
+  --line: #cbd4d1;
+  --line-dark: #37525b;
+  --blue: #205b62;
+  --blue-deep: #17474e;
   --amber: #B7792B;
-  --inverse-text: #E8E7E2;
-  --inverse-muted: #9AA1A7;
+  --inverse-text: #e8f0ef;
+  --inverse-muted: #b4c7c9;
+  --mint: #bcebe3;
 
   /* Spacing scale: 8 / 16 / 24 / 32 / 48 / 64 / 96 / 128 */
   --s1: 8px;
@@ -28,10 +29,11 @@
   --s8: 128px;
 
   /* Structure */
-  --maxw: 1280px;
+  --maxw: 1440px;
   --read: 720px;
-  --radius: 3px;
-  --header-h: 76px;
+  --radius: 0px;
+  --header-h: 72px;
+  --gutter: clamp(22px, 5vw, 88px);
 }
 
 /* ----------------------------------------------------------------- reset */
@@ -1289,7 +1291,7 @@ summary:focus-visible {
 .home-cs__dl:hover { text-decoration: none; border-bottom-color: var(--blue); }
 .home-cs__dl .mono { font-size: 10.5px; color: var(--graphite-soft); }
 
-:target { scroll-margin-top: calc(var(--header-h) + 16px); }
+:target { scroll-margin-top: calc(var(--header-h) + 18px); }
 
 @media (max-width: 860px) {
   .home-cs { grid-template-columns: 1fr; }
@@ -1301,28 +1303,8 @@ summary:focus-visible {
   .stage:hover, .stage:focus-within { background-color: transparent; }
 }
 
-/* Konxis editorial design */
-:root {
-  --paper: #f5f6f3;
-  --paper-2: #e9eeeb;
-  --graphite: #111d23;
-  --graphite-soft: #45545a;
-  --line: #cbd4d1;
-  --line-dark: #37525b;
-  --blue: #205b62;
-  --blue-deep: #17474e;
-  --inverse-text: #e8f0ef;
-  --inverse-muted: #b4c7c9;
-  --mint: #bcebe3;
-  --radius: 0px;
-  --header-h: 72px;
-  --maxw: 1440px;
-  --gutter: clamp(22px, 5vw, 88px);
-}
-
 .wrap, .header__inner { padding-inline: var(--gutter); }
 [hidden] { display: none !important; }
-main[id], main [id] { scroll-margin-top: calc(var(--header-h) + 18px); }
 
 .skip-link {
   position: fixed;
