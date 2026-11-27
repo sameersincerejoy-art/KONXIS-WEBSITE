@@ -93,6 +93,7 @@ if (form) {
     submit.disabled = fields.disabled = true;
     form.setAttribute("aria-busy", "true");
     showStatus("Sending your enquiry…");
+    submit.textContent = "Sending…";
     try {
       const response = await fetch(form.action, {
         method: "POST",
@@ -103,6 +104,7 @@ if (form) {
       const result = await response.json().catch(() => null);
       if (!response.ok || result?.ok !== true) {
         showStatus(result?.message || "The enquiry could not be sent. Your details are still here. Please try again or email Konxis.", true);
+        submit.textContent = "Send enquiry";
         return;
       }
 
@@ -112,8 +114,10 @@ if (form) {
       showStatus(result.preview
         ? "Preview successful. This test did not send an email."
         : "Your enquiry was sent to Konxis. The team will reply by email.");
+      submit.textContent = "Sent ✓";
     } catch {
       showStatus("We could not confirm delivery. Your details are still here. Please try again or email Konxis.", true);
+      submit.textContent = "Send enquiry";
     } finally {
       submit.disabled = fields.disabled = false;
       form.removeAttribute("aria-busy");

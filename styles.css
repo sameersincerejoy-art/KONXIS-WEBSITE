@@ -216,10 +216,13 @@ ul { margin: 0; padding: 0; list-style: none; }
   border-radius: var(--radius);
   border: 1px solid transparent;
   cursor: pointer;
-  transition: background-color .16s ease, color .16s ease, border-color .16s ease;
+  transition: background-color .16s ease, color .16s ease, border-color .16s ease, transform .16s ease, box-shadow .16s ease;
   text-decoration: none;
 }
 .btn:hover { text-decoration: none; }
+.btn:hover { transform: translateY(-1px); }
+.btn--primary:hover { box-shadow: 0 6px 18px -8px rgba(17, 29, 35, .45); }
+.btn--secondary:hover { box-shadow: 0 6px 18px -8px rgba(17, 29, 35, .25); }
 
 .btn--primary {
   background: var(--graphite);
@@ -332,8 +335,9 @@ ul { margin: 0; padding: 0; list-style: none; }
   text-decoration: none;
   padding: 4px 0;
   border-bottom: 1px solid transparent;
+  transition: color .15s ease, border-color .15s ease, padding-left .15s ease;
 }
-.nav a:hover { color: var(--graphite); text-decoration: none; }
+.nav a:hover { color: var(--graphite); text-decoration: none; padding-left: 4px; }
 .nav a.is-active { color: var(--blue); border-bottom-color: var(--blue); }
 
 .header__cta { flex-shrink: 0; }
@@ -391,7 +395,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   padding: var(--s7) 0 var(--s5);
   font-size: 15px;
 }
-.footer a { color: var(--inverse-text); }
+.footer a { color: var(--inverse-text); transition: color .15s ease; }
 .footer a:hover { color: #FFF; }
 
 .footer__top {
@@ -451,8 +455,11 @@ ul { margin: 0; padding: 0; list-style: none; }
   background: #FBFAF7;
   border-radius: var(--radius);
   padding: var(--s3);
+  transition: border-color .16s ease, box-shadow .16s ease, transform .16s ease;
 }
+.figure:hover { border-color: var(--graphite-soft); box-shadow: 0 10px 24px -14px rgba(17, 29, 35, .32); transform: translateY(-1px); }
 .section--dark .figure { border-color: var(--line-dark); background: rgba(255,255,255,.03); }
+.section--dark .figure:hover { border-color: var(--line-dark); box-shadow: 0 10px 24px -14px rgba(0, 0, 0, .45); }
 
 /* Evidence badges */
 .badge {
@@ -479,7 +486,9 @@ ul { margin: 0; padding: 0; list-style: none; }
   font-size: 12px;
   letter-spacing: 0.12em;
   color: var(--blue);
+  transition: color .15s ease;
 }
+.idx:hover { color: var(--blue-deep); }
 
 /* Definition rows (capability lists) */
 .spec-list { border-top: 1px solid var(--line); }
@@ -516,14 +525,31 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 
 /* Card-ish block, minimal */
+
+/* Hover lift for grids of cards that don't already have their own rule. */
+.solve-cell, .ind-panel, .cs-card, .case, .rung, .stage, .ev-label, .home-cs__item {
+  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+.solve-cell:hover, .ind-panel:hover, .cs-card:hover, .case:hover { transform: translateY(-2px); box-shadow: 0 12px 28px -16px rgba(17, 29, 35, .32); }
+.rung:hover, .stage:hover, .ev-label:hover, .home-cs__item:hover { transform: translateY(-1px); }
+.section--dark .solve-cell:hover, .section--dark .ind-panel:hover, .section--dark .cs-card:hover { box-shadow: 0 12px 28px -16px rgba(0, 0, 0, .5); }
 .block {
   border: 1px solid var(--line);
   border-radius: var(--radius);
   padding: var(--s4);
   background: transparent;
-  transition: border-color .16s ease;
+  transition: border-color .16s ease, box-shadow .16s ease, transform .16s ease;
 }
-.block:hover { border-color: #B9B5AA; }
+.block:hover { border-color: #B9B5AA; box-shadow: 0 8px 22px -12px rgba(17, 29, 35, .3); transform: translateY(-1px); }
+
+/* Don't apply the section entrance animation to editorial pages
+   (they use [data-reveal] or have their own entrance treatment). */
+.editorial .section,
+.page-head,
+.opening,
+.field-hero,
+.capability-band,
+.section--dark.section { animation: none; opacity: 1; transform: none; }
 
 /* Page header for inner pages */
 .page-head {
@@ -576,6 +602,13 @@ ul { margin: 0; padding: 0; list-style: none; }
 .tbl td:first-child { color: var(--graphite); font-weight: 500; }
 
 /* --------------------------------------------------------------- forms */
+
+/* Subtle lift on focused fields for a polished feel. */
+.field input:hover,
+.field select:hover,
+.field textarea:hover {
+  border-color: var(--graphite-soft);
+}
 
 .form-grid {
   display: grid;
@@ -830,6 +863,16 @@ ul { margin: 0; padding: 0; list-style: none; }
   white-space: nowrap;
 }
 .qed dd { margin: 0; color: var(--graphite-soft); }
+
+
+
+/* Hover lift for card grids across the site */
+.solve-cell, .ind-panel, .cs-card, .case, .rung, .stage, .ev-label, .home-cs__item {
+  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+.solve-cell:hover, .ind-panel:hover, .cs-card:hover, .case:hover { transform: translateY(-2px); box-shadow: 0 12px 28px -16px rgba(17, 29, 35, .32); }
+.rung:hover, .stage:hover, .ev-label:hover, .home-cs__item:hover { transform: translateY(-1px); }
+.section--dark .solve-cell:hover, .section--dark .ind-panel:hover, .section--dark .cs-card:hover { box-shadow: 0 12px 28px -16px rgba(0, 0, 0, .5); }
 
 /* Evidence ladder (section 09) */
 .ladder {
@@ -1178,8 +1221,9 @@ ul { margin: 0; padding: 0; list-style: none; }
   color: var(--blue);
   border-bottom: 1px solid rgba(40, 91, 120, .35);
   padding: 2px 0;
+  transition: border-bottom-color .15s ease, color .15s ease, transform .15s ease;
 }
-.cs-download:hover { text-decoration: none; border-bottom-color: var(--blue); }
+.cs-download:hover { text-decoration: none; border-bottom-color: var(--blue); color: var(--blue-deep); transform: translateX(3px); }
 .cs-download svg { flex-shrink: 0; }
 
 .cs-gate {
@@ -1287,14 +1331,28 @@ summary:focus-visible {
   color: var(--blue);
   border-bottom: 1px solid rgba(40, 91, 120, .35);
   padding: 2px 0;
+  transition: border-bottom-color .15s ease, color .15s ease, transform .15s ease;
 }
-.home-cs__dl:hover { text-decoration: none; border-bottom-color: var(--blue); }
+.home-cs__dl:hover { text-decoration: none; border-bottom-color: var(--blue); color: var(--blue-deep); transform: translateX(3px); }
 .home-cs__dl .mono { font-size: 10.5px; color: var(--graphite-soft); }
 
 :target { scroll-margin-top: calc(var(--header-h) + 18px); }
 
 @media (max-width: 860px) {
   .home-cs { grid-template-columns: 1fr; }
+}
+
+/* Page-load entrance: sections fade in on scroll-able pages that don't
+   already use the editorial [data-reveal] system. */
+.section { opacity: 0; transform: translateY(8px); animation: section-in .5s cubic-bezier(.18,.68,.25,1) both; }
+.section:nth-child(2) { animation-delay: .05s; }
+.section:nth-child(3) { animation-delay: .1s; }
+.section:nth-child(4) { animation-delay: .15s; }
+.section:nth-child(5) { animation-delay: .2s; }
+
+@keyframes section-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
