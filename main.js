@@ -136,6 +136,8 @@ if (heroPlate && !reducedMotion.matches) {
     const bounds = heroPlate.getBoundingClientRect();
     const progress = Math.max(0, Math.min(1, (window.scrollY / bounds.height - .08) / .47));
     heroPlate.style.setProperty("--plate-reveal", progress.toFixed(3));
+    // Subtle parallax drift on the secondary hero image: moves up ~24px as the plate reveals.
+    heroPlate.style.setProperty("--plate-drift", (-24 * progress).toFixed(2));
   };
   window.addEventListener("scroll", () => {
     if (!reducedMotion.matches && !plateFrame && heroPlate.getBoundingClientRect().bottom > 0) {

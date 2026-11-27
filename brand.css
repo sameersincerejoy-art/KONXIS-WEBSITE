@@ -41,6 +41,8 @@
   position: absolute;
   inset: 0;
   opacity: var(--plate-reveal, 0);
+  transform: translateY(calc(var(--plate-drift, 0) * 1px));
+  transition: transform .08s linear;
 }
 @media (prefers-reduced-motion: reduce) {
   .field-hero__second { display: none; }
@@ -80,7 +82,8 @@
   font-size: .93rem;
   color: #e3eae5;
 }
-.field-result strong { font-family: var(--heading); font-weight: 400; font-size: 2.45rem; line-height: 1; color: #eff9ef; }
+.field-result strong { font-family: var(--heading); font-weight: 400; font-size: 2.45rem; line-height: 1; color: #eff9ef; transition: color .18s ease; }
+.field-result:hover strong { color: #FFF; }
 
 .field-method { background: #e9eee4; }
 .field-method__head { max-width: 840px; margin-bottom: clamp(32px, 6vw, 72px); }
