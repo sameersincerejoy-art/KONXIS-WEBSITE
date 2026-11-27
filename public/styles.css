@@ -1470,6 +1470,7 @@ summary:focus-visible {
    the aside drops below and the form uses the full content width up to 960px. */
 .intake-main { grid-column: 1 / -1; }
 .intake-aside { grid-column: 1 / -1; }
+.intake-aside > * { margin-inline: auto; max-width: 960px; }
 
 .intake-main > #intake-form,
 .intake-main > .enquiry-panel { margin-inline: auto; max-width: 960px; }
