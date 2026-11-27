@@ -274,7 +274,6 @@
 
 /* A clearer reading order and focus states for the shared enquiry form. */
 .editorial .enquiry-panel {
-  margin-inline: auto;
   margin-top: 12px;
   padding: clamp(18px, 3vw, 34px);
   border: 1px solid var(--line);
