@@ -648,7 +648,12 @@ ul { margin: 0; padding: 0; list-style: none; }
   border-radius: var(--radius);
   padding: 11px 12px;
   width: 100%;
-  transition: border-color .14s ease;
+  transition: border-color .14s ease, background-color .14s ease;
+}
+.field input:hover,
+.field select:hover,
+.field textarea:hover {
+  background: #F7F8F4;
 }
 .field input:focus-visible,
 .field select:focus-visible,
@@ -869,11 +874,6 @@ ul { margin: 0; padding: 0; list-style: none; }
   transition: color .14s ease;
 }
 .qed dd {
-  transition: color .14s ease;
-}
-.qed > *:hover dt { color: var(--blue); }
-.qed > *:hover dd { color: var(--graphite); }
-.qed dd {
   font-family: "IBM Plex Mono", monospace;
   font-size: 11px;
   letter-spacing: 0.1em;
@@ -881,18 +881,13 @@ ul { margin: 0; padding: 0; list-style: none; }
   color: var(--graphite-soft);
   padding-top: 4px;
   white-space: nowrap;
+  transition: color .14s ease;
 }
-.qed dd { margin: 0; color: var(--graphite-soft); }
+.qed > *:hover dt { color: var(--blue); }
+.qed > *:hover dd { color: var(--graphite); }
 
 
 
-/* Hover lift for card grids across the site */
-.solve-cell, .ind-panel, .cs-card, .case, .rung, .stage, .ev-label, .home-cs__item {
-  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
-}
-.solve-cell:hover, .ind-panel:hover, .cs-card:hover, .case:hover { transform: translateY(-2px); box-shadow: 0 12px 28px -16px rgba(17, 29, 35, .32); }
-.rung:hover, .stage:hover, .ev-label:hover, .home-cs__item:hover { transform: translateY(-1px); }
-.section--dark .solve-cell:hover, .section--dark .ind-panel:hover, .section--dark .cs-card:hover { box-shadow: 0 12px 28px -16px rgba(0, 0, 0, .5); }
 
 /* Evidence ladder (section 09) */
 .ladder {
@@ -1183,13 +1178,17 @@ ul { margin: 0; padding: 0; list-style: none; }
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--graphite-soft);
+  transition: color .15s ease;
 }
 .cs-focus dd {
   margin: 0;
   font-size: 14.5px;
   line-height: 1.5;
   color: var(--graphite);
+  transition: color .15s ease;
 }
+.cs-focus > *:hover dt { color: var(--blue); }
+.cs-focus > *:hover dd { color: var(--graphite); }
 
 .cs-finding {
   margin-top: var(--s3);
@@ -1401,8 +1400,20 @@ summary:focus-visible {
   to { opacity: 1; transform: none; }
 }
 
+/* Page-load entrance: sections fade in on scroll-able pages that don't
+   already use the editorial [data-reveal] system. */
+.section { opacity: 0; transform: translateY(8px); animation: section-in .5s cubic-bezier(.18,.68,.25,1) both; }
+.section:nth-child(2) { animation-delay: .05s; }
+.section:nth-child(3) { animation-delay: .1s; }
+.section:nth-child(4) { animation-delay: .15s; }
+.section:nth-child(5) { animation-delay: .2s; }
+.section--dark .section { animation: none; opacity: 1; transform: none; }
+.section--dark.section { animation: none; opacity: 1; transform: none; }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto !important; }
+  .section { animation: none !important; opacity: 1 !important; transform: none !important; }
+  [data-reveal] { opacity: 1 !important; transform: none !important; }
   .nav a:hover, .stage:hover, .stage:focus-within, .stage:hover::before, .stage:focus-within::before { transition: none; }
   .stage:hover, .stage:focus-within { background-color: transparent; }
 }
@@ -1536,8 +1547,7 @@ summary:focus-visible {
 
 .work-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(22px, 4vw, 62px); }
 .work { border-bottom: 1px solid var(--line); }
-.work__image { display: block; overflow: hidden; background: #eff0eb; border: 1px solid var(--line); }
-.work__image { position: relative; overflow: hidden; }
+.work__image { display: block; overflow: hidden; background: #eff0eb; border: 1px solid var(--line); position: relative; }
 .work__image::after {
   content: "";
   position: absolute;
@@ -1702,4 +1712,4 @@ fieldset.field { min-width: 0; padding: 16px; border: 1px solid var(--line); }
 .cs-card__tags .mono, .cs-focus dt { font-size: .78rem; }
 .cs-card__subtitle, .cs-focus dd, .cs-finding p, .cs-limits li { font-size: 1rem; }
 .cs-card__foot { margin-top: 0; }
-.cs-finding { background: var(--paper-2); }
+
