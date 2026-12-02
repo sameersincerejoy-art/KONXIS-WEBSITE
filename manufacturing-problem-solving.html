@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manufacturing Problem Solving for Components | Konxis</title>
+<meta name="description" content="Component manufacturing problems investigated and fixed — cracking, distortion, scrap, tolerance and assembly failures, with the fix verified in production.">
+<link rel="canonical" href="https://www.konxis.com/manufacturing-problem-solving.html">
+<meta property="og:site_name" content="Konxis Engineering">
+<meta property="og:locale" content="en_IN">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Manufacturing Problem Solving for Components | Konxis">
+<meta property="og:description" content="Engineering investigation of component cracking, distortion, scrap, tolerance and assembly problems in production.">
+<meta property="og:url" content="https://www.konxis.com/manufacturing-problem-solving.html">
+<meta property="og:image" content="https://www.konxis.com/assets/images/fatigue-study.webp">
+<meta property="og:image:width" content="1536">
+<meta property="og:image:height" content="1024">
+<meta property="og:image:alt" content="Bracket component used to illustrate manufacturing problem investigation">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Manufacturing Problem Solving for Components | Konxis">
+<meta name="twitter:description" content="Engineering investigation of component cracking, distortion, scrap, tolerance and assembly problems in production.">
+<meta name="twitter:image" content="https://www.konxis.com/assets/images/fatigue-study.webp">
+<meta name="twitter:image:alt" content="Bracket component used to illustrate manufacturing problem investigation">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Xmind:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=9c3711dfa7d799c9d592909b15026f3d">
+<link rel="stylesheet" href="editorial.css">
+<link rel="stylesheet" href="brand.css">
+<link rel="icon" href="assets/konxis-mark.svg" type="image/svg+xml">
+<script src="main.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.konxis.com/manufacturing-problem-solving.html#page",
+      "url": "https://www.konxis.com/manufacturing-problem-solving.html",
+      "name": "Manufacturing problem solving",
+      "description": "Engineering investigation of component cracking, distortion, scrap, tolerance and assembly problems in production.",
+      "isPartOf": { "@id": "https://www.konxis.com/#website" },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.konxis.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.konxis.com/capabilities.html" },
+        { "@type": "ListItem", "position": 3, "name": "Manufacturing problem solving", "item": "https://www.konxis.com/manufacturing-problem-solving.html" }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.konxis.com/manufacturing-problem-solving.html#service",
+      "name": "Manufacturing problem solving",
+      "serviceType": "Manufacturing and component problem investigation",
+      "provider": { "@id": "https://www.konxis.com/#organization" },
+      "areaServed": { "@type": "Country", "name": "India" },
+      "description": "Investigation and correction of component manufacturing problems: cracking, distortion, scrap, wear, tolerance stack-up, assembly interference and supplier non-conformance.",
+      "url": "https://www.konxis.com/manufacturing-problem-solving.html"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.konxis.com/manufacturing-problem-solving.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What kinds of manufacturing problems do you investigate?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Component and assembly problems that persist after the usual corrections: cracking during production or in service, distortion after machining, welding or heat treatment, unexplained scrap rates, wear and seizure, joints that loosen, leaks, interference and fit problems at assembly, and purchased parts that do not conform to the drawing. The common thread is that the cause has not been established, so the corrections are being tried in sequence rather than chosen." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this a design problem or a process problem?",
+          "acceptedAnswer": { "@type": "Answer", "text": "It is often both, which is why single-cause investigations stall. A feature that is too sharp for the material, a tolerance the process cannot hold, a residual stress from the process route, and an inspection method that cannot see the defect can all coexist. The investigation separates these contributions with evidence before recommending a change, because a process correction applied to a design problem usually returns." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you work from production data and rejected parts?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes, and production data is usually the most useful evidence available. Scrap rate over time, which batches are affected, where on the part the defect appears, measurement records, process parameters and the sequence of operations all narrow the cause before any modelling is done. Rejected parts are examined for the failure origin, and photographs or samples can be enough to begin." }
+        },
+        {
+          "@type": "Question",
+          "name": "How is a fix verified?",
+          "acceptedAnswer": { "@type": "Answer", "text": "By a defined check on production, not by a single good part. The acceptance criterion is agreed in advance — scrap rate over a stated batch size, measurement of the critical feature across a sample, a proof test, or a specified number of cycles without the defect. If the evidence does not support the change, that is reported rather than presented as a success." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="editorial">
+
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="header">
+  <div class="header__inner">
+    <a class="wordmark" href="index.html" aria-label="Konxis Engineering — home">
+      <img class="wordmark__mark" src="assets/konxis-mark.svg" width="36" height="36" alt="">
+      <span class="wordmark__text">Konxis<small>Engineering</small></span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-controls="primary-nav" aria-expanded="false"><span>Menu</span><span class="nav-toggle__bars" aria-hidden="true"></span></button>
+
+    <nav class="nav" id="primary-nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="capabilities.html">Services</a>
+      <a href="industries.html">Industries</a>
+      <a href="case-studies.html">Case Studies</a>
+      <a href="insights.html">Insights</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a class="btn btn--primary nav__cta" href="contact.html#intake-form">Discuss a project</a>
+    </nav>
+  </div>
+</header>
+
+<nav class="crumbs" aria-label="Breadcrumb">
+  <div class="wrap">
+    <ol>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="capabilities.html">Services</a></li>
+      <li aria-current="page">Manufacturing problem solving</li>
+    </ol>
+  </div>
+</nav>
+
+<main id="main" tabindex="-1">
+
+<section class="page-head">
+  <div class="wrap">
+    <p class="eyebrow">Service · Manufacturing problem solving</p>
+    <h1 class="display-page">When the drawing is right and the part is not.</h1>
+    <p class="lede mt4">Cracking in production, distortion after machining, scrap that will not come down, parts that do not fit at assembly. Konxis investigates component manufacturing problems where the cause has not been established — and where the corrections so far have been chosen by trial rather than by evidence.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="#intake-form">Discuss a production problem</a></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="grid">
+      <div style="grid-column:span 7">
+        <span class="eyebrow">The situation</span>
+        <h2 class="h-section">The part passed first article. Then production started.</h2>
+        <p class="body mt4">A prototype is made slowly, by the most experienced operator, from the best material, with the tooling still new. Production does none of those things. A feature that was comfortable in the prototype can be marginal at the real cycle time, with the real material batch, on the real machine, with the real fixture.</p>
+        <p class="body mt3">What follows is familiar: a scrap rate that is accepted as normal, a process parameter adjusted until the parts stop cracking, a supplier blamed for a dimension that the drawing never really defined, an inspection step added to catch what the process should not have produced. Each response reduces the symptom and leaves the cause in place.</p>
+        <p class="body mt3">The cost is not only the scrap. It is the capacity consumed by rework, the inventory held to cover yield, the warranty exposure that appears two years later, and the engineering time spent managing a problem that nobody has explained.</p>
+        <div class="note mt4"><strong>Typical outcome:</strong> a mechanism supported by production and physical evidence, a change aimed at that mechanism, and an agreed check that shows whether the change worked.</div>
+      </div>
+      <div style="grid-column:span 5">
+        <div class="figure">
+          <span class="mono">Problems we investigate</span>
+          <ul class="spec-list mt3">
+            <li>Cracking during production or in service</li>
+            <li>Distortion after welding, machining or heat treatment</li>
+            <li>Unexplained or batch-dependent scrap</li>
+            <li>Wear, seizure and premature replacement</li>
+            <li>Joints that loosen or leak</li>
+            <li>Interference and fit problems at assembly</li>
+            <li>Purchased parts that do not meet the drawing</li>
+            <li>Problems that appear only after a supplier or process change</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--band">
+  <div class="wrap">
+    <span class="eyebrow">Where the cause hides</span>
+    <h2 class="h-section">Four contributors, usually together</h2>
+    <p class="lede mt3">Investigations that fail tend to commit to one explanation early. The useful discipline is to test all four against the evidence.</p>
+
+    <div class="prow mt6">
+      <div><span class="mono">01 · Design</span><h3 class="h-subsection mt2">The geometry asks too much of the process</h3></div>
+      <div>
+        <p class="body">A sharp internal corner, an abrupt section change, a thin wall next to a thick boss, a weld placed at the highest stressed point, a tolerance that assumes a capability the process does not have. The design may be adequate on paper and still be the reason the process cannot hold it.</p>
+        <p class="mono mt3">Evidence</p>
+        <p class="body mt2">Failure origin relative to geometry, stress concentration, measured distortion pattern, capability of the feature against its tolerance.</p>
+      </div>
+    </div>
+
+    <div class="prow">
+      <div><span class="mono">02 · Process</span><h3 class="h-subsection mt2">The route introduces the damage</h3></div>
+      <div>
+        <p class="body">Residual stress from forming, welding or heat treatment. Machining that relieves stress unevenly. Clamping that deforms the part before the cut. Tool wear that drifts through a batch. A process window that is being run at its edge to hit cycle time.</p>
+        <p class="mono mt3">Evidence</p>
+        <p class="body mt2">When the defect appears in the sequence, which batches are affected, parameter records, distortion measured before and after each operation.</p>
+      </div>
+    </div>
+
+    <div class="prow">
+      <div><span class="mono">03 · Material</span><h3 class="h-subsection mt2">The specification was met, the behaviour was not</h3></div>
+      <div>
+        <p class="body">A certificate confirms composition and properties, not suitability. Casting porosity, inclusion content, anisotropy from rolling, heat-treatment condition, weldability and hydrogen pick-up can all change the outcome while every document is in order.</p>
+        <p class="mono mt3">Evidence</p>
+        <p class="body mt2">Fracture appearance, microstructure or hardness where relevant, batch traceability, behaviour across material lots.</p>
+      </div>
+    </div>
+
+    <div class="prow">
+      <div><span class="mono">04 · Measurement</span><h3 class="h-subsection mt2">The part was never defined the way it is checked</h3></div>
+      <div>
+        <p class="body">A datum scheme that does not match function, a profile checked at points that do not control fit, an inspection that cannot detect the defect that matters, a drawing dimension that leaves the critical stack unassigned. A problem can look like a manufacturing failure when it is a definition failure.</p>
+        <p class="mono mt3">Evidence</p>
+        <p class="body mt2">Tolerance stack-up, gauge capability, correlation between measured and functional behaviour, assembly trials.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="grid">
+      <div style="grid-column:span 6">
+        <span class="eyebrow">Scrap is a measurement</span>
+        <h2 class="h-section">Production data is the cheapest evidence you own.</h2>
+        <p class="body mt4">A scrap rate is not just a number to reduce. Its structure carries information. If defects concentrate in the first parts after a tool change, the cause is likely set-up or thermal. If they appear in a run of batches and then stop, suspect material. If they scale with cycle time, the process window is the place to look. If they appear only on one machine, the machine is part of the mechanism.</p>
+        <p class="body mt3">Before a model is built, the production record is interrogated: defect location, batch pattern, process parameters, measurement history, operator and shift effects, and what changed before the problem started. This often narrows the cause to one or two mechanisms, which is what makes any subsequent analysis worth doing.</p>
+      </div>
+      <div style="grid-column:span 6">
+        <div class="figure">
+          <span class="mono">Investigation sequence</span>
+          <ul class="spec-list mt3">
+            <li>Define the defect and how often it occurs</li>
+            <li>Examine rejected parts for origin and mechanism</li>
+            <li>Reconstruct the process route and what changed</li>
+            <li>Test candidate mechanisms against the record</li>
+            <li>Model only the mechanism the evidence supports</li>
+            <li>Choose a design or process change</li>
+            <li>Agree the acceptance criterion in advance</li>
+            <li>Verify on a defined production sample</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--band">
+  <div class="wrap">
+    <span class="eyebrow">Corrective action</span>
+    <h2 class="h-section">A change you can defend to your customer</h2>
+    <p class="body mt4">When a defect reaches a customer, the question is rarely just &ldquo;what did you change?&rdquo; It is &ldquo;how do you know it worked?&rdquo; A corrective action built on a demonstrated mechanism, with a defined verification, is easier to defend than a containment step and a promise.</p>
+    <div class="grid mt5">
+      <div style="grid-column:span 6">
+        <ul class="tlist">
+          <li>Failure mechanism and origin stated explicitly</li>
+          <li>Contribution of design, process, material and definition separated</li>
+          <li>Change recommended at the level where the cause sits</li>
+          <li>Effect of the change on strength, life and cost assessed</li>
+        </ul>
+      </div>
+      <div style="grid-column:span 6">
+        <ul class="tlist">
+          <li>Verification plan with an agreed acceptance criterion</li>
+          <li>Inspection or process control where residual risk remains</li>
+          <li>Drawing and specification updates where the definition was at fault</li>
+          <li>Statement of what remains uncertain after the change</li>
+        </ul>
+      </div>
+    </div>
+    <p class="mt5"><a class="arrow-link" href="mechanical-failure-analysis.html">How a failure investigation is structured <span aria-hidden="true">→</span></a></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="rel-next">
+      <span class="eyebrow">Related services</span>
+      <h2 class="h-section">Where this connects</h2>
+      <div class="rel-grid">
+        <a href="product-development.html"><span>Service</span><strong>Design changes and product development</strong></a>
+        <a href="design-consultancy.html"><span>Service</span><strong>Design for manufacture and review</strong></a>
+        <a href="critical-parts-development.html"><span>Service</span><strong>Developing a replacement critical part</strong></a>
+        <a href="industrial-equipment-analysis.html"><span>Industry</span><strong>Industrial equipment &amp; machinery</strong></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--band">
+  <div class="wrap">
+    <span class="eyebrow">Questions</span>
+    <h2 class="h-section">Manufacturing problems, answered</h2>
+    <div class="faq mt5" style="max-width:900px">
+      <details open>
+        <summary>What kinds of manufacturing problems do you investigate?</summary>
+        <div class="faq__answer"><p>Component and assembly problems that persist after the usual corrections: cracking during production or in service, distortion after machining, welding or heat treatment, unexplained scrap rates, wear and seizure, joints that loosen, leaks, interference and fit problems at assembly, and purchased parts that do not conform to the drawing. The common thread is that the cause has not been established, so the corrections are being tried in sequence rather than chosen.</p></div>
+      </details>
+      <details>
+        <summary>Is this a design problem or a process problem?</summary>
+        <div class="faq__answer"><p>It is often both, which is why single-cause investigations stall. A feature that is too sharp for the material, a tolerance the process cannot hold, a residual stress from the process route, and an inspection method that cannot see the defect can all coexist. The investigation separates these contributions with evidence before recommending a change, because a process correction applied to a design problem usually returns.</p></div>
+      </details>
+      <details>
+        <summary>Can you work from production data and rejected parts?</summary>
+        <div class="faq__answer"><p>Yes, and production data is usually the most useful evidence available. Scrap rate over time, which batches are affected, where on the part the defect appears, measurement records, process parameters and the sequence of operations all narrow the cause before any modelling is done. Rejected parts are examined for the failure origin, and photographs or samples can be enough to begin.</p></div>
+      </details>
+      <details>
+        <summary>How is a fix verified?</summary>
+        <div class="faq__answer"><p>By a defined check on production, not by a single good part. The acceptance criterion is agreed in advance — scrap rate over a stated batch size, measurement of the critical feature across a sample, a proof test, or a specified number of cycles without the defect. If the evidence does not support the change, that is reported rather than presented as a success.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2 class="h-section">Tell us what is going wrong in production.</h2>
+    <form id="intake-form" class="enquiry-panel" action="/api/enquiry" method="post">
+      <p class="body">Tell us what the part is doing, when it started, and what has already been tried.</p>
+      <fieldset class="enquiry-fields">
+        <legend class="visually-hidden">Enquiry details</legend>
+        <div class="form-grid mt4">
+          <div class="field">
+            <label for="f-name">Name</label>
+            <input id="f-name" name="name" autocomplete="name" maxlength="100" required>
+          </div>
+          <div class="field">
+            <label for="f-email">Work email</label>
+            <input type="email" id="f-email" name="email" autocomplete="email" maxlength="254" required>
+          </div>
+          <div class="field field--full">
+            <label for="f-problem">What is happening to the part?</label>
+            <textarea id="f-problem" name="problem" maxlength="3000" required aria-describedby="problem-hint"></textarea>
+            <span class="hint" id="problem-hint">A few sentences are enough. Keep restricted technical details for a follow-up.</span>
+          </div>
+        </div>
+        <details class="enquiry-optional">
+          <summary>Add production context (optional)</summary>
+          <div class="form-grid mt2">
+            <div class="field">
+              <label for="f-company">Company</label>
+              <input id="f-company" name="company" autocomplete="organization" maxlength="160">
+            </div>
+            <div class="field">
+              <label for="f-timeline">Volume or timeline</label>
+              <input id="f-timeline" name="timeline" maxlength="100">
+            </div>
+          </div>
+        </details>
+        <div hidden aria-hidden="true">
+          <label for="f-reference">Reference</label>
+          <input id="f-reference" name="reference" type="text" autocomplete="off" tabindex="-1">
+        </div>
+        <input type="hidden" name="service" value="Manufacturing problem solving">
+      </fieldset>
+      <p class="caption mt3">Submitting sends these details to Konxis through its email delivery provider. <a href="privacy.html">Privacy policy</a>.</p>
+      <div class="btn-row enquiry-panel__actions">
+        <button type="submit" class="btn btn--primary" disabled>Send enquiry</button>
+        <a class="btn btn--secondary" href="mailto:consult@konxis.com">Email Konxis</a>
+      </div>
+      <p class="enquiry-status" id="form-status" role="status"></p>
+      <noscript><p class="note">Email <a href="mailto:consult@konxis.com">consult@konxis.com</a> to discuss the problem.</p></noscript>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="wordmark" href="index.html">
+          <img class="wordmark__mark" src="assets/konxis-mark.svg" width="36" height="36" alt="">
+          <span class="wordmark__text">Konxis<small>Engineering</small></span>
+        </a>
+        <p class="footer__tagline">Mechanical product development, design and engineering analysis.</p>
+        <p class="footer__tagline">Ahmedabad, India · Working across India.</p>
+        <ul class="footer__contact">
+          <li><a href="mailto:consult@konxis.com">consult@konxis.com</a></li>
+          <li><a href="https://www.linkedin.com/in/konxis-engineering-and-consultants-282970450" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="product-development.html">Product development</a></li>
+          <li><a href="design-consultancy.html">Design consultancy</a></li>
+          <li><a href="manufacturing-problem-solving.html">Manufacturing problem solving</a></li>
+          <li><a href="critical-parts-development.html">Critical parts development</a></li>
+          <li><a href="structural-analysis.html">Structural &amp; nonlinear FEA</a></li>
+          <li><a href="fatigue-analysis.html">Fatigue &amp; structural life</a></li>
+          <li><a href="vibration-analysis.html">Vibration &amp; dynamics</a></li>
+          <li><a href="fea-model-review.html">FEA model review</a></li>
+          <li><a href="mechanical-failure-analysis.html">Failure &amp; root-cause analysis</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Industries</h4>
+        <ul>
+          <li><a href="industrial-equipment-analysis.html">Industrial equipment</a></li>
+          <li><a href="automotive-structural-analysis.html">Automotive &amp; mobility</a></li>
+          <li><a href="aerospace-structural-analysis.html">Aerospace structures</a></li>
+          <li><a href="heavy-equipment-analysis.html">Heavy equipment &amp; energy</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="case-studies.html">Case studies</a></li>
+          <li><a href="insights.html">Insights</a></li>
+          <li><a href="glossary.html">Glossary</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="footer__legal">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Engagement</a>
+        <span>© 2026 Konxis Engineering</span>
+      </div>
+    </div>
+
+    <p class="footer__note">All information exchanged in connection with an enquiry is treated as confidential and is not disclosed to third parties without consent. Case studies are labelled by evidence status: synthetic studies and literature-informed reconstructions use illustrative inputs and are not presented as completed client results. Konxis provides engineering design, development and analysis support; it is not a certification or regulatory authority.</p>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -20,6 +20,58 @@
 <link rel="stylesheet" href="brand.css">
 <link rel="icon" href="assets/konxis-mark.svg" type="image/svg+xml">
 <script src="main.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.konxis.com/fea-model-review.html#page",
+      "url": "https://www.konxis.com/fea-model-review.html",
+      "name": "Independent FEA model review and validation",
+      "isPartOf": { "@id": "https://www.konxis.com/#website" },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.konxis.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Capabilities", "item": "https://www.konxis.com/capabilities.html" },
+        { "@type": "ListItem", "position": 3, "name": "FEA model review", "item": "https://www.konxis.com/fea-model-review.html" }
+      ]
+    },
+    {
+      "@type": "Service",
+      "name": "Independent FEA model review and validation",
+      "serviceType": "Simulation verification and validation",
+      "provider": { "@id": "https://www.konxis.com/#organization" },
+      "areaServed": { "@type": "Country", "name": "India" },
+      "description": "Independent review of finite element model assumptions, sensitivity and test correlation before a simulation result is relied on for an engineering decision.",
+      "url": "https://www.konxis.com/fea-model-review.html"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does an independent model review actually check?",
+          "acceptedAnswer": { "@type": "Answer", "text": "The engineering question the model is meant to answer, geometry and defeature choices, loads and their derivation, constraint and contact representation, material inputs and their sources, mesh and convergence evidence, equilibrium and reaction checks, and the sensitivity of the conclusion to the inputs that remain uncertain. The review reports which of these could change the answer — not simply which deviate from a checklist." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a review be done without the original model files?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Often, yes. A report, results, plots and the stated assumptions can support a meaningful review, and gaps in the reported basis are themselves a finding. Access to the input deck extends the review to numerical and modelling details, so the depth of what can be concluded is stated up front." }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does a model review take?",
+          "acceptedAnswer": { "@type": "Answer", "text": "A focused review of a single model and decision is typically a short engagement rather than a project. The scope is agreed first, because a review that has to inform a pending design decision needs a different depth from a general audit of a model library." }
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body class="editorial">
 
@@ -37,13 +89,13 @@
 
     <nav class="nav" id="primary-nav" aria-label="Primary">
       <a href="index.html">Home</a>
-      <a href="capabilities.html">Capabilities</a>
+      <a href="capabilities.html">Services</a>
       <a href="industries.html">Industries</a>
       <a href="case-studies.html">Case Studies</a>
       <a href="insights.html">Insights</a>
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
-      <a class="btn btn--primary nav__cta" href="contact.html#intake-form">Discuss a problem</a>
+      <a class="btn btn--primary nav__cta" href="contact.html#intake-form">Discuss a project</a>
     </nav>
   </div>
 </header>
@@ -75,6 +127,39 @@
     </div>
   </section>
   <section class="field-section">
+    <div class="field-shell">
+      <div class="field-split">
+        <div>
+          <p class="field-label">Questions</p>
+          <h2 class="h-section">Model review, answered</h2>
+        </div>
+        <div class="faq">
+          <details open>
+            <summary>What does an independent model review actually check?</summary>
+            <div class="faq__answer"><p>The engineering question the model is meant to answer, geometry and defeature choices, loads and their derivation, constraint and contact representation, material inputs and their sources, mesh and convergence evidence, equilibrium and reaction checks, and the sensitivity of the conclusion to the inputs that remain uncertain. The review reports which of these could change the answer — not simply which deviate from a checklist.</p></div>
+          </details>
+          <details>
+            <summary>Can a review be done without the original model files?</summary>
+            <div class="faq__answer"><p>Often, yes. A report, results, plots and the stated assumptions can support a meaningful review, and gaps in the reported basis are themselves a finding. Access to the input deck extends the review to numerical and modelling details, so the depth of what can be concluded is stated up front.</p></div>
+          </details>
+          <details>
+            <summary>How long does a model review take?</summary>
+            <div class="faq__answer"><p>A focused review of a single model and decision is typically a short engagement rather than a project. The scope is agreed first, because a review that has to inform a pending design decision needs a different depth from a general audit of a model library.</p></div>
+          </details>
+        </div>
+      </div>
+      <div class="rel-next mt6">
+        <p class="field-label">Related</p>
+        <div class="rel-grid">
+          <a href="what-makes-a-simulation-trustworthy.html"><span>Article</span><strong>What makes a simulation trustworthy?</strong></a>
+          <a href="why-fea-results-can-be-misleading.html"><span>Article</span><strong>Why FEA results can be misleading</strong></a>
+          <a href="structural-analysis.html"><span>Service</span><strong>Structural &amp; nonlinear FEA</strong></a>
+          <a href="glossary.html"><span>Reference</span><strong>Verification and validation terms</strong></a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="field-section section--band">
     <div class="field-shell">
       <h2 class="h-section">Tell us what you need to figure out.</h2>
       <form id="intake-form" class="enquiry-panel" action="/api/enquiry" method="post">
@@ -135,29 +220,52 @@
           <img class="wordmark__mark" src="assets/konxis-mark.svg" width="36" height="36" alt="">
           <span class="wordmark__text">Konxis<small>Engineering</small></span>
         </a>
-        <p class="footer__tagline">Advanced engineering analysis for difficult mechanical problems.</p>
-        <p class="footer__tagline" style="margin-top:8px">Ahmedabad, India · Working across India.</p>
+        <p class="footer__tagline">Mechanical product development, design and engineering analysis.</p>
+        <p class="footer__tagline">Ahmedabad, India · Working across India.</p>
+        <ul class="footer__contact">
+          <li><a href="mailto:consult@konxis.com">consult@konxis.com</a></li>
+          <li><a href="https://www.linkedin.com/in/konxis-engineering-and-consultants-282970450" rel="noopener">LinkedIn</a></li>
+        </ul>
       </div>
+
       <div>
-        <h4>Navigate</h4>
+        <h4>Services</h4>
         <ul>
-          <li><a href="capabilities.html">Capabilities</a></li>
-          <li><a href="industries.html">Industries</a></li>
-          <li><a href="case-studies.html">Case Studies</a></li>
+          <li><a href="product-development.html">Product development</a></li>
+          <li><a href="design-consultancy.html">Design consultancy</a></li>
+          <li><a href="manufacturing-problem-solving.html">Manufacturing problem solving</a></li>
+          <li><a href="critical-parts-development.html">Critical parts development</a></li>
+          <li><a href="structural-analysis.html">Structural &amp; nonlinear FEA</a></li>
+          <li><a href="fatigue-analysis.html">Fatigue &amp; structural life</a></li>
+          <li><a href="vibration-analysis.html">Vibration &amp; dynamics</a></li>
+          <li><a href="fea-model-review.html">FEA model review</a></li>
+          <li><a href="mechanical-failure-analysis.html">Failure &amp; root-cause analysis</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Industries</h4>
+        <ul>
+          <li><a href="industrial-equipment-analysis.html">Industrial equipment</a></li>
+          <li><a href="automotive-structural-analysis.html">Automotive &amp; mobility</a></li>
+          <li><a href="aerospace-structural-analysis.html">Aerospace structures</a></li>
+          <li><a href="heavy-equipment-analysis.html">Heavy equipment &amp; energy</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="case-studies.html">Case studies</a></li>
           <li><a href="insights.html">Insights</a></li>
+          <li><a href="glossary.html">Glossary</a></li>
+          <li><a href="faq.html">FAQ</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
-      <div>
-        <h4>Contact</h4>
-        <ul>
-          <li><a href="mailto:consult@konxis.com">consult@konxis.com</a></li>
-          <li>Ahmedabad, India</li>
-          <li><a href="https://www.linkedin.com/in/konxis-engineering-and-consultants-282970450" rel="noopener">LinkedIn</a></li>
-        </ul>
-      </div>
     </div>
+
     <div class="footer__bottom">
       <div class="footer__legal">
         <a href="privacy.html">Privacy Policy</a>
@@ -165,7 +273,8 @@
         <span>© 2026 Konxis Engineering</span>
       </div>
     </div>
-    <p class="footer__note">All information exchanged in connection with an enquiry is treated as confidential and is not disclosed to third parties without consent. Case studies are labelled by evidence status: synthetic studies and literature-informed reconstructions use illustrative inputs and are not presented as completed client results. Konxis provides engineering analysis and technical support; it is not a certification or regulatory authority.</p>
+
+    <p class="footer__note">All information exchanged in connection with an enquiry is treated as confidential and is not disclosed to third parties without consent. Case studies are labelled by evidence status: synthetic studies and literature-informed reconstructions use illustrative inputs and are not presented as completed client results. Konxis provides engineering design, development and analysis support; it is not a certification or regulatory authority.</p>
   </div>
 </footer>
 

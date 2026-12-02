@@ -20,6 +20,58 @@
 <link rel="stylesheet" href="brand.css">
 <link rel="icon" href="assets/konxis-mark.svg" type="image/svg+xml">
 <script src="main.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.konxis.com/mechanical-failure-analysis.html#page",
+      "url": "https://www.konxis.com/mechanical-failure-analysis.html",
+      "name": "Mechanical failure and root-cause analysis",
+      "isPartOf": { "@id": "https://www.konxis.com/#website" },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.konxis.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Capabilities", "item": "https://www.konxis.com/capabilities.html" },
+        { "@type": "ListItem", "position": 3, "name": "Mechanical failure analysis", "item": "https://www.konxis.com/mechanical-failure-analysis.html" }
+      ]
+    },
+    {
+      "@type": "Service",
+      "name": "Mechanical failure and root-cause analysis",
+      "serviceType": "Failure investigation",
+      "provider": { "@id": "https://www.konxis.com/#organization" },
+      "areaServed": { "@type": "Country", "name": "India" },
+      "description": "Investigation of repeated mechanical failures, fatigue cracks, unexpected deformation and joint problems, to identify the likely mechanism and the evidence needed to confirm it.",
+      "url": "https://www.konxis.com/mechanical-failure-analysis.html"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What information helps a failure investigation most?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Photographs of the failure with the fracture surface visible, the location and orientation of the crack, the service history and operating conditions, drawings and material specification, and any previous analysis or test report. The location and orientation of a crack are often the most informative single pieces of evidence, because they indicate the stress direction and the initiation site." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you identify why a part failed without inspecting it?",
+          "acceptedAnswer": { "@type": "Answer", "text": "A strong engineering hypothesis can often be formed from the evidence available — geometry, loading, material and failure appearance. That is not the same as confirming the mechanism. Where physical evidence is missing, the assessment states which explanations remain open and what examination would distinguish between them." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a failure investigation also include the fix?",
+          "acceptedAnswer": { "@type": "Answer", "text": "It can. Understanding the mechanism is the first half; deciding whether the right response is a design change, a process change, an inspection requirement or an operating restriction is the second. Where a design change is proposed, it is assessed against the same mechanism so the recommendation addresses the cause rather than the symptom." }
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body class="editorial">
 
@@ -37,13 +89,13 @@
 
     <nav class="nav" id="primary-nav" aria-label="Primary">
       <a href="index.html">Home</a>
-      <a href="capabilities.html">Capabilities</a>
+      <a href="capabilities.html">Services</a>
       <a href="industries.html">Industries</a>
       <a href="case-studies.html">Case Studies</a>
       <a href="insights.html">Insights</a>
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
-      <a class="btn btn--primary nav__cta" href="contact.html#intake-form">Discuss a problem</a>
+      <a class="btn btn--primary nav__cta" href="contact.html#intake-form">Discuss a project</a>
     </nav>
   </div>
 </header>
@@ -75,6 +127,39 @@
     </div>
   </section>
   <section class="field-section">
+    <div class="field-shell">
+      <div class="field-split">
+        <div>
+          <p class="field-label">Questions</p>
+          <h2 class="h-section">Failure investigation, answered</h2>
+        </div>
+        <div class="faq">
+          <details open>
+            <summary>What information helps a failure investigation most?</summary>
+            <div class="faq__answer"><p>Photographs of the failure with the fracture surface visible, the location and orientation of the crack, the service history and operating conditions, drawings and material specification, and any previous analysis or test report. The location and orientation of a crack are often the most informative single pieces of evidence, because they indicate the stress direction and the initiation site.</p></div>
+          </details>
+          <details>
+            <summary>Can you identify why a part failed without inspecting it?</summary>
+            <div class="faq__answer"><p>A strong engineering hypothesis can often be formed from the evidence available — geometry, loading, material and failure appearance. That is not the same as confirming the mechanism. Where physical evidence is missing, the assessment states which explanations remain open and what examination would distinguish between them.</p></div>
+          </details>
+          <details>
+            <summary>Does a failure investigation also include the fix?</summary>
+            <div class="faq__answer"><p>It can. Understanding the mechanism is the first half; deciding whether the right response is a design change, a process change, an inspection requirement or an operating restriction is the second. Where a design change is proposed, it is assessed against the same mechanism so the recommendation addresses the cause rather than the symptom.</p></div>
+          </details>
+        </div>
+      </div>
+      <div class="rel-next mt6">
+        <p class="field-label">Related</p>
+        <div class="rel-grid">
+          <a href="fatigue-analysis.html"><span>Service</span><strong>Fatigue &amp; structural life</strong></a>
+          <a href="structural-analysis.html"><span>Service</span><strong>Structural &amp; nonlinear FEA</strong></a>
+          <a href="case-studies.html#alternator-bracket"><span>Evidence</span><strong>Bracket fatigue investigation</strong></a>
+          <a href="glossary.html"><span>Reference</span><strong>Failure and fatigue terms</strong></a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="field-section section--band">
     <div class="field-shell">
       <h2 class="h-section">Tell us what you need to figure out.</h2>
       <form id="intake-form" class="enquiry-panel" action="/api/enquiry" method="post">
@@ -135,29 +220,52 @@
           <img class="wordmark__mark" src="assets/konxis-mark.svg" width="36" height="36" alt="">
           <span class="wordmark__text">Konxis<small>Engineering</small></span>
         </a>
-        <p class="footer__tagline">Advanced engineering analysis for difficult mechanical problems.</p>
-        <p class="footer__tagline" style="margin-top:8px">Ahmedabad, India · Working across India.</p>
+        <p class="footer__tagline">Mechanical product development, design and engineering analysis.</p>
+        <p class="footer__tagline">Ahmedabad, India · Working across India.</p>
+        <ul class="footer__contact">
+          <li><a href="mailto:consult@konxis.com">consult@konxis.com</a></li>
+          <li><a href="https://www.linkedin.com/in/konxis-engineering-and-consultants-282970450" rel="noopener">LinkedIn</a></li>
+        </ul>
       </div>
+
       <div>
-        <h4>Navigate</h4>
+        <h4>Services</h4>
         <ul>
-          <li><a href="capabilities.html">Capabilities</a></li>
-          <li><a href="industries.html">Industries</a></li>
-          <li><a href="case-studies.html">Case Studies</a></li>
+          <li><a href="product-development.html">Product development</a></li>
+          <li><a href="design-consultancy.html">Design consultancy</a></li>
+          <li><a href="manufacturing-problem-solving.html">Manufacturing problem solving</a></li>
+          <li><a href="critical-parts-development.html">Critical parts development</a></li>
+          <li><a href="structural-analysis.html">Structural &amp; nonlinear FEA</a></li>
+          <li><a href="fatigue-analysis.html">Fatigue &amp; structural life</a></li>
+          <li><a href="vibration-analysis.html">Vibration &amp; dynamics</a></li>
+          <li><a href="fea-model-review.html">FEA model review</a></li>
+          <li><a href="mechanical-failure-analysis.html">Failure &amp; root-cause analysis</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Industries</h4>
+        <ul>
+          <li><a href="industrial-equipment-analysis.html">Industrial equipment</a></li>
+          <li><a href="automotive-structural-analysis.html">Automotive &amp; mobility</a></li>
+          <li><a href="aerospace-structural-analysis.html">Aerospace structures</a></li>
+          <li><a href="heavy-equipment-analysis.html">Heavy equipment &amp; energy</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="case-studies.html">Case studies</a></li>
           <li><a href="insights.html">Insights</a></li>
+          <li><a href="glossary.html">Glossary</a></li>
+          <li><a href="faq.html">FAQ</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
-      <div>
-        <h4>Contact</h4>
-        <ul>
-          <li><a href="mailto:consult@konxis.com">consult@konxis.com</a></li>
-          <li>Ahmedabad, India</li>
-          <li><a href="https://www.linkedin.com/in/konxis-engineering-and-consultants-282970450" rel="noopener">LinkedIn</a></li>
-        </ul>
-      </div>
     </div>
+
     <div class="footer__bottom">
       <div class="footer__legal">
         <a href="privacy.html">Privacy Policy</a>
@@ -165,7 +273,8 @@
         <span>© 2026 Konxis Engineering</span>
       </div>
     </div>
-    <p class="footer__note">All information exchanged in connection with an enquiry is treated as confidential and is not disclosed to third parties without consent. Case studies are labelled by evidence status: synthetic studies and literature-informed reconstructions use illustrative inputs and are not presented as completed client results. Konxis provides engineering analysis and technical support; it is not a certification or regulatory authority.</p>
+
+    <p class="footer__note">All information exchanged in connection with an enquiry is treated as confidential and is not disclosed to third parties without consent. Case studies are labelled by evidence status: synthetic studies and literature-informed reconstructions use illustrative inputs and are not presented as completed client results. Konxis provides engineering design, development and analysis support; it is not a certification or regulatory authority.</p>
   </div>
 </footer>
 

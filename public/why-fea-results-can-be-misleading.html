@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why FEA Results Can Be Misleading | Konxis Engineering</title>
+<meta name="description" content="A converged solution is not a correct engineering answer. Three questions to ask before accepting a contour plot: load path, constraint and quantity.">
+<link rel="canonical" href="https://www.konxis.com/why-fea-results-can-be-misleading.html">
+<meta property="og:site_name" content="Konxis Engineering">
+<meta property="og:locale" content="en_IN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Why FEA Results Can Be Misleading | Konxis Engineering">
+<meta property="og:description" content="A converged solution is not a correct engineering answer. Three questions to ask before a contour plot is accepted as evidence.">
+<meta property="og:url" content="https://www.konxis.com/why-fea-results-can-be-misleading.html">
+<meta property="og:image" content="https://www.konxis.com/assets/images/structural-bracket.webp">
+<meta property="og:image:width" content="1536">
+<meta property="og:image:height" content="1024">
+<meta property="og:image:alt" content="Structural bracket used to illustrate FEA interpretation">
+<meta property="article:published_time" content="2026-12-02">
+<meta property="article:section" content="Analysis">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Why FEA Results Can Be Misleading | Konxis">
+<meta name="twitter:description" content="Convergence is a numerical statement, not a physical one. Three questions before trusting a result.">
+<meta name="twitter:image" content="https://www.konxis.com/assets/images/structural-bracket.webp">
+<meta name="twitter:image:alt" content="Structural bracket used to illustrate FEA interpretation">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Xmind:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=9c3711dfa7d799c9d592909b15026f3d">
+<link rel="stylesheet" href="editorial.css">
+<link rel="stylesheet" href="brand.css">
+<link rel="icon" href="assets/konxis-mark.svg" type="image/svg+xml">
+<script src="main.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.konxis.com/why-fea-results-can-be-misleading.html#article",
+      "headline": "Why FEA results can be misleading",
+      "description": "A converged solution is not automatically a correct engineering answer. Three questions to ask before a contour plot is accepted as evidence.",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "inLanguage": "en",
+      "articleSection": "Analysis",
+      "author": { "@id": "https://www.konxis.com/#organization" },
+      "publisher": { "@id": "https://www.konxis.com/#organization" },
+      "mainEntityOfPage": { "@id": "https://www.konxis.com/why-fea-results-can-be-misleading.html#page" },
+      "image": "https://www.konxis.com/assets/images/structural-bracket.webp"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.konxis.com/why-fea-results-can-be-misleading.html#page",
+      "url": "https://www.konxis.com/why-fea-results-can-be-misleading.html",
+      "isPartOf": { "@id": "https://www.konxis.com/#website" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.konxis.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Insights", "item": "https://www.konxis.com/insights.html" },
+        { "@type": "ListItem", "position": 3, "name": "Why FEA results can be misleading", "item": "https://www.konxis.com/why-fea-results-can-be-misleading.html" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="editorial">
+
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="header">
+  <div class="header__inner">
+    <a class="wordmark" href="index.html" aria-label="Konxis Engineering — home">
+      <img class="wordmark__mark" src="assets/konxis-mark.svg" width="36" height="36" alt="">
+      <span class="wordmark__text">Konxis<small>Engineering</small></span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-controls="primary-nav" aria-expanded="false"><span>Menu</span><span class="nav-toggle__bars" aria-hidden="true"></span></button>
+
+    <nav class="nav" id="primary-nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="capabilities.html">Services</a>
+      <a href="industries.html">Industries</a>
+      <a href="case-studies.html">Case Studies</a>
+      <a href="insights.html" class="is-active" aria-current="page">Insights</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a class="btn btn--primary nav__cta" href="contact.html#intake-form">Discuss a project</a>
+    </nav>
+  </div>
+</header>
+
+<nav class="crumbs" aria-label="Breadcrumb">
+  <div class="wrap">
+    <ol>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="insights.html">Insights</a></li>
+      <li aria-current="page">Why FEA results mislead</li>
+    </ol>
+  </div>
+</nav>
+
+<main id="main" tabindex="-1">
+
+<section class="page-head">
+  <div class="wrap">
+    <span class="eyebrow">Analysis</span>
+    <h1 class="display-page display-page--single">Why FEA results can be misleading.</h1>
+    <p class="lede mt4">A converged solution is not automatically a correct engineering answer.</p>
+    <div class="article-meta">
+      <span>Konxis Engineering</span>
+      <span>2 min read</span>
+      <time datetime="2026-12-02">2 December 2026</time>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="measure">
+      <p class="body">Convergence is a numerical statement. It says the solver found a solution that satisfies the discretised equations to a tolerance. It says nothing about whether those equations describe the physical problem in front of you.</p>
+
+      <p class="body mt3">The common failure pattern is familiar: a model runs, the contour plot is smooth, stresses look plausible, and the result is accepted because nothing obviously went wrong. But a model can converge perfectly and still represent the wrong load path, the wrong constraint, or the wrong failure mechanism.</p>
+
+      <h2 class="h-subsection mt5">Three questions before a result is trusted</h2>
+      <ul class="tlist mt3">
+        <li><strong>Is the load path right?</strong> Where the load actually enters and leaves the structure is usually decided by contact, preload and joint behaviour — not by the geometry alone.</li>
+        <li><strong>Is the constraint real?</strong> A convenient symmetry plane or a fixed bolt face can suppress exactly the deformation that is causing the problem.</li>
+        <li><strong>Is the quantity being read the quantity that matters?</strong> Peak nodal stress at a re-entrant corner is not a physical stress. It is a mesh-dependent number.</li>
+      </ul>
+
+      <p class="body mt4">Each of these can be wrong while the solution still converges cleanly. The plot looks the same either way.</p>
+
+      <h2 class="h-subsection mt5">What makes a result evidence</h2>
+      <p class="body mt3">A result becomes evidence when it has been challenged: mesh and convergence checks, sensitivity to boundary conditions and material inputs, equilibrium and hand-calculation sanity checks, and — where it exists — comparison against measurement.</p>
+
+      <blockquote class="pull mt4">The question is never &ldquo;does it converge?&rdquo; It is &ldquo;what would have to be true for this answer to be wrong — and have we checked?&rdquo;</blockquote>
+
+      <p class="body mt4">That is the difference between running a simulation and doing engineering with it. The contour plot is the beginning of the argument, not the end of it.</p>
+
+      <p class="caption mt5">Related terms: <a href="glossary.html#convergence">convergence</a>, <a href="glossary.html#boundary-condition">boundary condition</a>, <a href="glossary.html#stress-singularity">stress singularity</a>, <a href="glossary.html#load-path">load path</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--band">
+  <div class="wrap">
+    <div class="rel-next">
+      <span class="eyebrow">Related</span>
+      <h2 class="h-section">Continue reading</h2>
+      <div class="rel-grid">
+        <a href="what-makes-a-simulation-trustworthy.html"><span>Verification &amp; validation</span><strong>What makes a simulation trustworthy?</strong></a>
+        <a href="fea-model-review.html"><span>Service</span><strong>Independent FEA model review</strong></a>
+        <a href="structural-analysis.html"><span>Service</span><strong>Structural &amp; nonlinear FEA</strong></a>
+        <a href="insights.html"><span>Index</span><strong>All engineering insights</strong></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--dark">
+  <div class="wrap">
+    <span class="eyebrow">Next step</span>
+    <h2 class="h-section">Is a result being questioned in a design review?</h2>
+    <p class="body mt4" style="color:#9AA1A7;max-width:720px">An independent review can establish what the model actually supports, which assumptions are load-bearing, and what additional evidence would settle the question.</p>
+    <div class="btn-row">
+      <a class="btn btn--primary" href="contact.html#intake-form">Discuss a Model</a>
+      <a class="btn btn--secondary" href="mailto:consult@konxis.com">Email Konxis</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="wordmark" href="index.html">
+          <img class="wordmark__mark" src="assets/konxis-mark.svg" width="36" height="36" alt="">
+          <span class="wordmark__text">Konxis<small>Engineering</small></span>
+        </a>
+        <p class="footer__tagline">Mechanical product development, design and engineering analysis.</p>
+        <p class="footer__tagline">Ahmedabad, India · Working across India.</p>
+        <ul class="footer__contact">
+          <li><a href="mailto:consult@konxis.com">consult@konxis.com</a></li>
+          <li><a href="https://www.linkedin.com/in/konxis-engineering-and-consultants-282970450" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="product-development.html">Product development</a></li>
+          <li><a href="design-consultancy.html">Design consultancy</a></li>
+          <li><a href="manufacturing-problem-solving.html">Manufacturing problem solving</a></li>
+          <li><a href="critical-parts-development.html">Critical parts development</a></li>
+          <li><a href="structural-analysis.html">Structural &amp; nonlinear FEA</a></li>
+          <li><a href="fatigue-analysis.html">Fatigue &amp; structural life</a></li>
+          <li><a href="vibration-analysis.html">Vibration &amp; dynamics</a></li>
+          <li><a href="fea-model-review.html">FEA model review</a></li>
+          <li><a href="mechanical-failure-analysis.html">Failure &amp; root-cause analysis</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Industries</h4>
+        <ul>
+          <li><a href="industrial-equipment-analysis.html">Industrial equipment</a></li>
+          <li><a href="automotive-structural-analysis.html">Automotive &amp; mobility</a></li>
+          <li><a href="aerospace-structural-analysis.html">Aerospace structures</a></li>
+          <li><a href="heavy-equipment-analysis.html">Heavy equipment &amp; energy</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="case-studies.html">Case studies</a></li>
+          <li><a href="insights.html">Insights</a></li>
+          <li><a href="glossary.html">Glossary</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="footer__legal">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Engagement</a>
+        <span>© 2026 Konxis Engineering</span>
+      </div>
+    </div>
+
+    <p class="footer__note">All information exchanged in connection with an enquiry is treated as confidential and is not disclosed to third parties without consent. Case studies are labelled by evidence status: synthetic studies and literature-informed reconstructions use illustrative inputs and are not presented as completed client results. Konxis provides engineering design, development and analysis support; it is not a certification or regulatory authority.</p>
+  </div>
+</footer>
+
+</body>
+</html>

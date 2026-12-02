@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Engineering FAQ: Development, Design &amp; Analysis | Konxis</title>
+<meta name="description" content="Answers on engaging Konxis: development and design scope, cost, what FEA can and cannot establish, fatigue inputs, deliverables and confidentiality.">
+<link rel="canonical" href="https://www.konxis.com/faq.html">
+<meta property="og:site_name" content="Konxis Engineering">
+<meta property="og:locale" content="en_IN">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Engineering FAQ: Development, Design &amp; Analysis | Konxis">
+<meta property="og:description" content="Answers on scope and cost, what FEA can establish, fatigue inputs, deliverables, confidentiality and the limits of the work.">
+<meta property="og:url" content="https://www.konxis.com/faq.html">
+<meta property="og:image" content="https://www.konxis.com/assets/images/team.jpg">
+<meta property="og:image:width" content="1400">
+<meta property="og:image:height" content="2100">
+<meta property="og:image:alt" content="Engineering drawings being reviewed at a work table">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Engineering FAQ: Development, Design &amp; Analysis | Konxis">
+<meta name="twitter:description" content="Scope, cost, FEA limits, fatigue inputs, deliverables and confidentiality.">
+<meta name="twitter:image" content="https://www.konxis.com/assets/images/team.jpg">
+<meta name="twitter:image:alt" content="Engineering drawings being reviewed at a work table">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Xmind:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=9c3711dfa7d799c9d592909b15026f3d">
+<link rel="stylesheet" href="editorial.css">
+<link rel="stylesheet" href="brand.css">
+<link rel="icon" href="assets/konxis-mark.svg" type="image/svg+xml">
+<script src="main.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.konxis.com/faq.html#page",
+      "url": "https://www.konxis.com/faq.html",
+      "name": "Engineering analysis FAQ",
+      "isPartOf": { "@id": "https://www.konxis.com/#website" },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.konxis.com/" },
+        { "@type": "ListItem", "position": 2, "name": "FAQ", "item": "https://www.konxis.com/faq.html" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.konxis.com/faq.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How does an engagement usually start?",
+          "acceptedAnswer": { "@type": "Answer", "text": "With a short engineering discussion, not a proposal template. You describe what is happening, what evidence exists and what decision is blocked. The first response is a view on what the problem actually is and what the smallest useful piece of work would be — which may be a calculation, a review of an existing model, a measurement or a targeted test." }
+        },
+        {
+          "@type": "Question",
+          "name": "What does an engagement cost?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Scope is agreed before work begins. A focused model review or diagnostic assessment is a smaller commitment than a full failure investigation, so the first step is matching scope to the decision you need to make. Work is quoted as a defined scope and fee rather than open-ended hours." }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you replace an internal design or CAE team?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. The usual arrangement is specialist support alongside an existing team: an independent model review, a difficult nonlinear or fatigue problem, an independent failure investigation, or additional capacity ahead of a design review or test campaign." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is an enquiry confidential?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Information exchanged in connection with an enquiry is treated as confidential and is not disclosed to third parties without consent. An NDA can be signed before technical detail is shared, and client names and engagements are not published." }
+        },
+        {
+          "@type": "Question",
+          "name": "Where do you work and can you support teams outside Ahmedabad?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Konxis is based in Ahmedabad and works with manufacturers and engineering teams across India, with select work for clients outside it. Files are exchanged over agreed channels, reviews run over call, and site or test attendance is scoped separately where it genuinely adds evidence." }
+        },
+        {
+          "@type": "Question",
+          "name": "What do you need from us to start?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Existing CAD or drawings, whatever loading and operating information you hold, material data if available, and any previous analysis, test reports or photographs of the failure. Missing inputs are not a blocker — identifying which evidence is actually needed is part of the work." }
+        },
+        {
+          "@type": "Question",
+          "name": "What can finite element analysis actually establish?",
+          "acceptedAnswer": { "@type": "Answer", "text": "FEA establishes how a defined idealisation of a structure responds to defined loading, to a stated numerical tolerance. It can compare design options, identify the governing region and mechanism, and show sensitivity to uncertain inputs. It cannot by itself confirm that the idealisation represents the real component — that requires validation against physical evidence." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a converged solution mean the result is correct?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. Convergence is a numerical statement about solving the discretised equations consistently. A model can converge cleanly while representing the wrong load path, a non-physical constraint, or the wrong failure mechanism. The plot looks the same either way." }
+        },
+        {
+          "@type": "Question",
+          "name": "Do we need nonlinear analysis or is linear enough?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Linear analysis is correct when the load path does not change with load level, the material stays proportional and displacements are small enough not to alter equilibrium. If contact opens or closes, the material yields, or the structure stiffens or softens as it deforms, nonlinear behaviour is controlling the answer." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you work from an existing CAD model or solver deck?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Most work starts from CAD, drawings, a supplied mesh or an existing solver deck. Reviewing what a previous analysis actually assumed is often faster and more informative than rebuilding it, and it makes any disagreement with test data much easier to locate." }
+        },
+        {
+          "@type": "Question",
+          "name": "How can a part pass a static strength check and still crack?",
+          "acceptedAnswer": { "@type": "Answer", "text": "A static check compares one stress against a yield or ultimate limit. Fatigue compares a repeated stress range against a damage mechanism. A component can sit well below yield at its peak load and still accumulate damage at a notch, weld toe or surface defect over many smaller cycles." }
+        },
+        {
+          "@type": "Question",
+          "name": "What loading information is needed for a fatigue assessment?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Ideally a measured load spectrum, or enough operating information to construct one: cycle counts, amplitude distribution, mean load and the sequence of conditions. Where measurements do not exist, a stated assumed spectrum with a sensitivity study is more honest than a precise life number built on an invented duty cycle." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you assess the remaining life of a component already in service?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes, where the flaw is characterised and the material's crack-growth behaviour is available. A fracture-mechanics assessment can estimate growth to a limiting size and support an inspection interval. The result depends heavily on the assumed stress history and initial flaw size, so both are reported as inputs." }
+        },
+        {
+          "@type": "Question",
+          "name": "What does a final report contain?",
+          "acceptedAnswer": { "@type": "Answer", "text": "The engineering question and the decision it supports, the modelling or assessment basis, loads and constraints, material assumptions and their sources, verification evidence such as convergence and equilibrium checks, results interpreted against the decision, sensitivity to uncertain inputs, recommended next actions, and a clear statement of what the work does not establish." }
+        },
+        {
+          "@type": "Question",
+          "name": "Will the work be presented as a measured or validated result if it is not?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. Assumed inputs, calculated results, simulation output, measured results and experimental validation are distinguished explicitly in every deliverable. Numerically stable results are never presented as physically validated, and proposed tests are never presented as completed ones." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can the conclusion be that nothing needs to change?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes, and it is a legitimate outcome. If the analysis shows the design is adequate for the stated requirement, the useful deliverable is that conclusion with its basis and limits — not a recommendation for unnecessary work." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Konxis a certification, testing or regulatory authority?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. Konxis provides engineering analysis and technical support. It is not a certification, inspection or regulatory authority, does not operate a physical test laboratory, and does not issue compliance sign-off. Any approval or qualification activity is defined separately according to the applicable programme requirements." }
+        },
+        {
+          "@type": "Question",
+          "name": "Why are the case studies labelled synthetic or literature-informed?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Because that is what they are. Each study carries an evidence classification describing what kind of work it is, so a calculated indicator is not mistaken for a measured service result. Client engagements are shown only where a genuine engagement exists and its results are approved for publication." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="editorial">
+
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="header">
+  <div class="header__inner">
+    <a class="wordmark" href="index.html" aria-label="Konxis Engineering — home">
+      <img class="wordmark__mark" src="assets/konxis-mark.svg" width="36" height="36" alt="">
+      <span class="wordmark__text">Konxis<small>Engineering</small></span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-controls="primary-nav" aria-expanded="false"><span>Menu</span><span class="nav-toggle__bars" aria-hidden="true"></span></button>
+
+    <nav class="nav" id="primary-nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="capabilities.html">Services</a>
+      <a href="industries.html">Industries</a>
+      <a href="case-studies.html">Case Studies</a>
+      <a href="insights.html">Insights</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a class="btn btn--primary nav__cta" href="contact.html#intake-form">Discuss a project</a>
+    </nav>
+  </div>
+</header>
+
+<nav class="crumbs" aria-label="Breadcrumb">
+  <div class="wrap">
+    <ol>
+      <li><a href="index.html">Home</a></li>
+      <li aria-current="page">FAQ</li>
+    </ol>
+  </div>
+</nav>
+
+<main id="main" tabindex="-1">
+
+<section class="page-head">
+  <div class="wrap">
+    <span class="eyebrow">Reference</span>
+    <h1 class="display-page">Frequently asked questions.</h1>
+    <p class="lede mt4">What an engagement involves, what an analysis can and cannot establish, and where the limits of this practice sit. If your question is not here, ask it directly — an engineer will answer.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="contact.html#intake-form">Ask an engineer</a></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <span class="eyebrow">01 · Working with Konxis</span>
+    <h2 class="h-section">Engagement and scope</h2>
+    <div class="faq mt5" style="max-width:900px">
+      <details open>
+        <summary>How does an engagement usually start?</summary>
+        <div class="faq__answer"><p>With a short engineering discussion, not a proposal template. You describe what is happening, what evidence exists and what decision is blocked. The first response is a view on what the problem actually is and what the smallest useful piece of work would be — which may be a calculation, a review of an existing model, a measurement or a targeted test.</p></div>
+      </details>
+      <details>
+        <summary>What does an engagement cost?</summary>
+        <div class="faq__answer"><p>Scope is agreed before work begins. A focused model review or diagnostic assessment is a smaller commitment than a full failure investigation, so the first step is matching scope to the decision you need to make. Work is quoted as a defined scope and fee rather than open-ended hours.</p></div>
+      </details>
+      <details>
+        <summary>Do you replace an internal design or CAE team?</summary>
+        <div class="faq__answer"><p>No. The usual arrangement is specialist support alongside an existing team: an independent model review, a difficult nonlinear or fatigue problem, an independent failure investigation, or additional capacity ahead of a design review or test campaign.</p></div>
+      </details>
+      <details>
+        <summary>Is an enquiry confidential?</summary>
+        <div class="faq__answer"><p>Yes. Information exchanged in connection with an enquiry is treated as confidential and is not disclosed to third parties without consent. An NDA can be signed before technical detail is shared, and client names and engagements are not published.</p></div>
+      </details>
+      <details>
+        <summary>Where do you work and can you support teams outside Ahmedabad?</summary>
+        <div class="faq__answer"><p>Konxis is based in Ahmedabad and works with manufacturers and engineering teams across India, with select work for clients outside it. Files are exchanged over agreed channels, reviews run over call, and site or test attendance is scoped separately where it genuinely adds evidence.</p></div>
+      </details>
+      <details>
+        <summary>What do you need from us to start?</summary>
+        <div class="faq__answer"><p>Existing CAD or drawings, whatever loading and operating information you hold, material data if available, and any previous analysis, test reports or photographs of the failure. Missing inputs are not a blocker — identifying which evidence is actually needed is part of the work.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section section--band">
+  <div class="wrap">
+    <span class="eyebrow">02 · Analysis and simulation</span>
+    <h2 class="h-section">What FEA can and cannot establish</h2>
+    <div class="faq mt5" style="max-width:900px">
+      <details open>
+        <summary>What can finite element analysis actually establish?</summary>
+        <div class="faq__answer"><p>FEA establishes how a defined idealisation of a structure responds to defined loading, to a stated numerical tolerance. It can compare design options, identify the governing region and mechanism, and show sensitivity to uncertain inputs. It cannot by itself confirm that the idealisation represents the real component — that requires validation against physical evidence.</p></div>
+      </details>
+      <details>
+        <summary>Does a converged solution mean the result is correct?</summary>
+        <div class="faq__answer"><p>No. Convergence is a numerical statement about solving the discretised equations consistently. A model can converge cleanly while representing the wrong load path, a non-physical constraint, or the wrong failure mechanism. The plot looks the same either way.</p></div>
+      </details>
+      <details>
+        <summary>Do we need nonlinear analysis or is linear enough?</summary>
+        <div class="faq__answer"><p>Linear analysis is correct when the load path does not change with load level, the material stays proportional and displacements are small enough not to alter equilibrium. If contact opens or closes, the material yields, or the structure stiffens or softens as it deforms, nonlinear behaviour is controlling the answer.</p></div>
+      </details>
+      <details>
+        <summary>Can you work from an existing CAD model or solver deck?</summary>
+        <div class="faq__answer"><p>Yes. Most work starts from CAD, drawings, a supplied mesh or an existing solver deck. Reviewing what a previous analysis actually assumed is often faster and more informative than rebuilding it, and it makes any disagreement with test data much easier to locate.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <span class="eyebrow">03 · Failure and fatigue</span>
+    <h2 class="h-section">Why parts crack</h2>
+    <div class="faq mt5" style="max-width:900px">
+      <details open>
+        <summary>How can a part pass a static strength check and still crack?</summary>
+        <div class="faq__answer"><p>A static check compares one stress against a yield or ultimate limit. Fatigue compares a repeated stress range against a damage mechanism. A component can sit well below yield at its peak load and still accumulate damage at a notch, weld toe or surface defect over many smaller cycles.</p></div>
+      </details>
+      <details>
+        <summary>What loading information is needed for a fatigue assessment?</summary>
+        <div class="faq__answer"><p>Ideally a measured load spectrum, or enough operating information to construct one: cycle counts, amplitude distribution, mean load and the sequence of conditions. Where measurements do not exist, a stated assumed spectrum with a sensitivity study is more honest than a precise life number built on an invented duty cycle.</p></div>
+      </details>
+      <details>
+        <summary>Can you assess the remaining life of a component already in service?</summary>
+        <div class="faq__answer"><p>Yes, where the flaw is characterised and the material's crack-growth behaviour is available. A fracture-mechanics assessment can estimate growth to a limiting size and support an inspection interval. The result depends heavily on the assumed stress history and initial flaw size, so both are reported as inputs.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section section--band">
+  <div class="wrap">
+    <span class="eyebrow">04 · Deliverables and evidence</span>
+    <h2 class="h-section">What you get, and how it is labelled</h2>
+    <div class="faq mt5" style="max-width:900px">
+      <details open>
+        <summary>What does a final report contain?</summary>
+        <div class="faq__answer"><p>The engineering question and the decision it supports, the modelling or assessment basis, loads and constraints, material assumptions and their sources, verification evidence such as convergence and equilibrium checks, results interpreted against the decision, sensitivity to uncertain inputs, recommended next actions, and a clear statement of what the work does not establish.</p></div>
+      </details>
+      <details>
+        <summary>Will the work be presented as a measured or validated result if it is not?</summary>
+        <div class="faq__answer"><p>No. Assumed inputs, calculated results, simulation output, measured results and experimental validation are distinguished explicitly in every deliverable. Numerically stable results are never presented as physically validated, and proposed tests are never presented as completed ones.</p></div>
+      </details>
+      <details>
+        <summary>Can the conclusion be that nothing needs to change?</summary>
+        <div class="faq__answer"><p>Yes, and it is a legitimate outcome. If the analysis shows the design is adequate for the stated requirement, the useful deliverable is that conclusion with its basis and limits — not a recommendation for unnecessary work.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <span class="eyebrow">05 · Scope and limits</span>
+    <h2 class="h-section">What this practice does not do</h2>
+    <div class="faq mt5" style="max-width:900px">
+      <details open>
+        <summary>Is Konxis a certification, testing or regulatory authority?</summary>
+        <div class="faq__answer"><p>No. Konxis provides engineering analysis and technical support. It is not a certification, inspection or regulatory authority, does not operate a physical test laboratory, and does not issue compliance sign-off. Any approval or qualification activity is defined separately according to the applicable programme requirements.</p></div>
+      </details>
+      <details>
+        <summary>Why are the case studies labelled synthetic or literature-informed?</summary>
+        <div class="faq__answer"><p>Because that is what they are. Each study carries an evidence classification describing what kind of work it is, so a calculated indicator is not mistaken for a measured service result. Client engagements are shown only where a genuine engagement exists and its results are approved for publication.</p></div>
+      </details>
+    </div>
+
+    <div class="rel-next mt6">
+      <span class="eyebrow">Continue</span>
+      <h2 class="h-section">Where the detail lives</h2>
+      <div class="rel-grid">
+        <a href="glossary.html"><span>Reference</span><strong>Engineering glossary</strong></a>
+        <a href="capabilities.html"><span>Overview</span><strong>Analysis capabilities</strong></a>
+        <a href="case-studies.html"><span>Evidence</span><strong>How studies are labelled</strong></a>
+        <a href="about.html"><span>Company</span><strong>How the practice works</strong></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--dark">
+  <div class="wrap">
+    <span class="eyebrow">Next step</span>
+    <h2 class="h-section">Your question is not on this page?</h2>
+    <p class="body mt4" style="color:#9AA1A7;max-width:720px">Describe what is happening and what decision you need to make. An engineer reviews every enquiry and replies with a practical starting point — including saying so if the work is outside scope.</p>
+    <div class="btn-row">
+      <a class="btn btn--primary" href="contact.html#intake-form">Discuss an Engineering Problem</a>
+      <a class="btn btn--secondary" href="mailto:consult@konxis.com">Email Konxis</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="wordmark" href="index.html">
+          <img class="wordmark__mark" src="assets/konxis-mark.svg" width="36" height="36" alt="">
+          <span class="wordmark__text">Konxis<small>Engineering</small></span>
+        </a>
+        <p class="footer__tagline">Mechanical product development, design and engineering analysis.</p>
+        <p class="footer__tagline">Ahmedabad, India · Working across India.</p>
+        <ul class="footer__contact">
+          <li><a href="mailto:consult@konxis.com">consult@konxis.com</a></li>
+          <li><a href="https://www.linkedin.com/in/konxis-engineering-and-consultants-282970450" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="product-development.html">Product development</a></li>
+          <li><a href="design-consultancy.html">Design consultancy</a></li>
+          <li><a href="manufacturing-problem-solving.html">Manufacturing problem solving</a></li>
+          <li><a href="critical-parts-development.html">Critical parts development</a></li>
+          <li><a href="structural-analysis.html">Structural &amp; nonlinear FEA</a></li>
+          <li><a href="fatigue-analysis.html">Fatigue &amp; structural life</a></li>
+          <li><a href="vibration-analysis.html">Vibration &amp; dynamics</a></li>
+          <li><a href="fea-model-review.html">FEA model review</a></li>
+          <li><a href="mechanical-failure-analysis.html">Failure &amp; root-cause analysis</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Industries</h4>
+        <ul>
+          <li><a href="industrial-equipment-analysis.html">Industrial equipment</a></li>
+          <li><a href="automotive-structural-analysis.html">Automotive &amp; mobility</a></li>
+          <li><a href="aerospace-structural-analysis.html">Aerospace structures</a></li>
+          <li><a href="heavy-equipment-analysis.html">Heavy equipment &amp; energy</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="case-studies.html">Case studies</a></li>
+          <li><a href="insights.html">Insights</a></li>
+          <li><a href="glossary.html">Glossary</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="footer__legal">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Engagement</a>
+        <span>© 2026 Konxis Engineering</span>
+      </div>
+    </div>
+
+    <p class="footer__note">All information exchanged in connection with an enquiry is treated as confidential and is not disclosed to third parties without consent. Case studies are labelled by evidence status: synthetic studies and literature-informed reconstructions use illustrative inputs and are not presented as completed client results. Konxis provides engineering design, development and analysis support; it is not a certification or regulatory authority.</p>
+  </div>
+</footer>
+
+</body>
+</html>

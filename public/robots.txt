@@ -1,0 +1,40 @@
+# robots.txt — Konxis Engineering
+# Everything public is crawlable. Enquiries and internal handler paths are not.
+
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://www.konxis.com/sitemap.xml
+
+# Search and answer engines, explicitly allowed (AI answers need citations).
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Model-training-only crawlers: no search or citation benefit, so excluded.
+User-agent: CCBot
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /

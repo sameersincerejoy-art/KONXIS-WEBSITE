@@ -3,7 +3,18 @@ const LEGACY_CASE_URL =
 
 const MAX_BYTES = 18000;
 const CAMPAIGN_KEYS = ["utm_source", "utm_medium", "utm_campaign"];
-const SERVICE_NAMES = new Set(["Mechanical failure analysis", "FEA model review"]);
+const SERVICE_NAMES = new Set([
+  "Mechanical failure analysis",
+  "FEA model review",
+  "Structural analysis",
+  "Fatigue analysis",
+  "Vibration analysis",
+  "Composite analysis",
+  "Product development",
+  "Design consultancy",
+  "Manufacturing problem solving",
+  "Critical parts development",
+]);
 const EMAIL_FORMAT = /^[^\s@<>,;]+@[^\s@<>,;]+\.[^\s@<>,;]+$/;
 const UUID_FORMAT = /^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/i;
 const BUSY_MESSAGE = "The enquiry could not be sent right now. Try again or email consult@konxis.com.";

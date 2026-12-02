@@ -3,9 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Engineering Insights — Konxis Engineering</title>
-<meta name="description" content="Practical articles on analysis, failure investigation and verification — including when advanced simulation is necessary, when it is not, and how to tell whether an engineering result can actually be trusted.">
+<title>Engineering Insights on FEA, Fatigue &amp; Verification | Konxis</title>
+<meta name="description" content="Practical articles on why FEA results mislead, what verification and validation establish, and when nonlinear analysis is the right tool.">
 <link rel="canonical" href="https://www.konxis.com/insights.html">
+<meta property="og:site_name" content="Konxis Engineering">
+<meta property="og:locale" content="en_IN">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Engineering Insights on FEA, Fatigue &amp; Verification | Konxis">
+<meta property="og:description" content="Practical articles on why FEA results mislead, what verification and validation establish, and when nonlinear analysis is the right tool.">
+<meta property="og:url" content="https://www.konxis.com/insights.html">
+<meta property="og:image" content="https://www.konxis.com/assets/images/cam-study.webp">
+<meta property="og:image:width" content="1536">
+<meta property="og:image:height" content="1024">
+<meta property="og:image:alt" content="Engineering model study used to illustrate analysis articles">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Engineering Insights on FEA, Fatigue &amp; Verification | Konxis">
+<meta name="twitter:description" content="Practical articles on why FEA results mislead, what verification and validation actually establish, and when nonlinear analysis is the right tool.">
+<meta name="twitter:image" content="https://www.konxis.com/assets/images/cam-study.webp">
+<meta name="twitter:image:alt" content="Engineering model study used to illustrate analysis articles">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Xmind:wght@400..700&display=swap" rel="stylesheet">
@@ -14,12 +29,43 @@
 <link rel="stylesheet" href="brand.css">
 <link rel="icon" href="assets/konxis-mark.svg" type="image/svg+xml">
 <script src="main.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://www.konxis.com/insights.html#page",
+      "url": "https://www.konxis.com/insights.html",
+      "name": "Engineering Insights on FEA, Fatigue & Verification",
+      "description": "Practical articles on why FEA results mislead, what verification and validation actually establish, and when nonlinear analysis is the right tool.",
+      "isPartOf": { "@id": "https://www.konxis.com/#website" },
+      "inLanguage": "en",
+      "publisher": { "@id": "https://www.konxis.com/#organization" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.konxis.com/insights.html#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.konxis.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Insights", "item": "https://www.konxis.com/insights.html" }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Why FEA results can be misleading", "url": "https://www.konxis.com/why-fea-results-can-be-misleading.html" },
+        { "@type": "ListItem", "position": 2, "name": "What makes a simulation trustworthy?", "url": "https://www.konxis.com/what-makes-a-simulation-trustworthy.html" },
+        { "@type": "ListItem", "position": 3, "name": "When nonlinear analysis is actually necessary", "url": "https://www.konxis.com/when-nonlinear-analysis-is-needed.html" }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body class="editorial">
 
-<!-- Skip link -->
 <a class="skip-link" href="#main">Skip to main content</a>
-
 <header class="header">
   <div class="header__inner">
     <a class="wordmark" href="index.html" aria-label="Konxis Engineering — home">
@@ -31,16 +77,25 @@
 
     <nav class="nav" id="primary-nav" aria-label="Primary">
       <a href="index.html">Home</a>
-      <a href="capabilities.html">Capabilities</a>
+      <a href="capabilities.html">Services</a>
       <a href="industries.html">Industries</a>
       <a href="case-studies.html">Case Studies</a>
       <a href="insights.html" class="is-active" aria-current="page">Insights</a>
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
-      <a class="btn btn--primary nav__cta" href="contact.html#intake-form">Discuss a problem</a>
+      <a class="btn btn--primary nav__cta" href="contact.html#intake-form">Discuss a project</a>
     </nav>
   </div>
 </header>
+
+<nav class="crumbs" aria-label="Breadcrumb">
+  <div class="wrap">
+    <ol>
+      <li><a href="index.html">Home</a></li>
+      <li aria-current="page">Insights</li>
+    </ol>
+  </div>
+</nav>
 
 <main id="main" tabindex="-1">
 
@@ -54,7 +109,7 @@
 
 <section class="section">
   <div class="wrap">
-    <span class="eyebrow">Featured articles</span>
+    <span class="eyebrow">Articles</span>
 
     <article class="article">
       <div>
@@ -62,10 +117,10 @@
         <p class="caption mt2">2 min read<br>Konxis Engineering<br>2026</p>
       </div>
       <div>
-        <h2 class="article__title"><a href="#article-1">Why FEA results can be misleading</a></h2>
-        <p class="caption">A converged solution is not automatically a correct engineering answer.</p>
+        <h2 class="article__title"><a href="why-fea-results-can-be-misleading.html">Why FEA results can be misleading</a></h2>
+        <p class="caption">A converged solution is not automatically a correct engineering answer. Three questions to ask before a contour plot is accepted as evidence — load path, constraint and the quantity being read.</p>
       </div>
-      <a class="arrow-link" href="#article-1">Read article <span aria-hidden="true">→</span></a>
+      <a class="arrow-link" href="why-fea-results-can-be-misleading.html">Read article <span aria-hidden="true">→</span></a>
     </article>
 
     <article class="article">
@@ -74,10 +129,10 @@
         <p class="caption mt2">2 min read<br>Konxis Engineering<br>2026</p>
       </div>
       <div>
-        <h2 class="article__title"><a href="#article-2">What makes a simulation trustworthy?</a></h2>
-        <p class="caption">What verification and validation can establish — and what they cannot.</p>
+        <h2 class="article__title"><a href="what-makes-a-simulation-trustworthy.html">What makes a simulation trustworthy?</a></h2>
+        <p class="caption">Verification and validation answer different questions, and neither proves a model is right. What each can establish, and why confidence is graded rather than binary.</p>
       </div>
-      <a class="arrow-link" href="#article-2">Read article <span aria-hidden="true">→</span></a>
+      <a class="arrow-link" href="what-makes-a-simulation-trustworthy.html">Read article <span aria-hidden="true">→</span></a>
     </article>
 
     <article class="article">
@@ -86,135 +141,25 @@
         <p class="caption mt2">2 min read<br>Konxis Engineering<br>2026</p>
       </div>
       <div>
-        <h2 class="article__title"><a href="#article-3">When nonlinear analysis is actually necessary</a></h2>
-        <p class="caption">How to decide when the physics requires nonlinear behaviour and when a simpler model is better.</p>
+        <h2 class="article__title"><a href="when-nonlinear-analysis-is-needed.html">When nonlinear analysis is actually necessary</a></h2>
+        <p class="caption">Four questions that decide whether the physics requires nonlinear behaviour — and why a complex model you cannot verify is worse than a simple one you can.</p>
       </div>
-      <a class="arrow-link" href="#article-3">Read article <span aria-hidden="true">→</span></a>
+      <a class="arrow-link" href="when-nonlinear-analysis-is-needed.html">Read article <span aria-hidden="true">→</span></a>
     </article>
   </div>
 </section>
 
-<!-- ====================================================== Article 01 -->
-<section class="section" style="background:var(--paper-2);border-top:1px solid var(--line)" id="article-1">
+<section class="section section--band">
   <div class="wrap">
-    <div class="grid">
-      <div style="grid-column:span 3">
-        <span class="mono">Analysis</span>
-        <p class="caption mt2">2 min read<br>Konxis Engineering<br>2026</p>
-        <p class="mt4"><a class="arrow-link" href="insights.html">All articles <span aria-hidden="true">→</span></a></p>
-      </div>
-      <div style="grid-column:span 9">
-        <h2 class="display-page" style="font-size:clamp(30px,3.4vw,46px)">Why FEA results can be misleading</h2>
-        <p class="lede mt4">A converged solution is not automatically a correct engineering answer.</p>
-
-        <div class="measure mt5">
-          <p class="body">Convergence is a numerical statement. It says the solver found a solution that satisfies the discretised equations to a tolerance. It says nothing about whether those equations describe the physical problem in front of you.</p>
-
-          <p class="body mt3">The common failure pattern is familiar: a model runs, the contour plot is smooth, stresses look plausible, and the result is accepted because nothing obviously went wrong. But a model can converge perfectly and still represent the wrong load path, the wrong constraint, or the wrong failure mechanism.</p>
-
-          <h3 class="h-subsection mt5">Three questions before a result is trusted</h3>
-          <ul class="tlist mt3">
-            <li><strong>Is the load path right?</strong> Where the load actually enters and leaves the structure is usually decided by contact, preload and joint behaviour — not by the geometry alone.</li>
-            <li><strong>Is the constraint real?</strong> A convenient symmetry plane or a fixed bolt face can suppress exactly the deformation that is causing the problem.</li>
-            <li><strong>Is the quantity being read the quantity that matters?</strong> Peak nodal stress at a re-entrant corner is not a physical stress. It is a mesh-dependent number.</li>
-          </ul>
-
-          <p class="body mt4">Each of these can be wrong while the solution still converges cleanly. The plot looks the same either way.</p>
-
-          <h3 class="h-subsection mt5">What makes a result evidence</h3>
-          <p class="body mt3">A result becomes evidence when it has been challenged: mesh and convergence checks, sensitivity to boundary conditions and material inputs, equilibrium and hand-calculation sanity checks, and — where it exists — comparison against measurement.</p>
-
-          <blockquote class="pull mt4">The question is never &ldquo;does it converge?&rdquo; It is &ldquo;what would have to be true for this answer to be wrong — and have we checked?&rdquo;</blockquote>
-
-          <p class="body mt4">That is the difference between running a simulation and doing engineering with it. The contour plot is the beginning of the argument, not the end of it.</p>
-
-          <p class="mt5"><a class="arrow-link" href="capabilities.html#vv">More on verification &amp; validation <span aria-hidden="true">→</span></a></p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ====================================================== Article 02 -->
-<section class="section" id="article-2">
-  <div class="wrap">
-    <div class="grid">
-      <div style="grid-column:span 3">
-        <span class="mono">Verification &amp; validation</span>
-        <p class="caption mt2">2 min read<br>Konxis Engineering<br>2026</p>
-        <p class="mt4"><a class="arrow-link" href="insights.html">All articles <span aria-hidden="true">→</span></a></p>
-      </div>
-      <div style="grid-column:span 9">
-        <h2 class="display-page" style="font-size:clamp(30px,3.4vw,46px)">What makes a simulation trustworthy?</h2>
-        <p class="lede mt4">What verification and validation can establish — and what they cannot.</p>
-
-        <div class="measure mt5">
-          <p class="body">Trust is not a property of a model. It is a relationship between a model, a specific use, and the evidence available to support that use.</p>
-
-          <p class="body mt3">Two distinct questions are usually mixed together. <strong>Verification</strong> asks whether the analysis has been set up and solved correctly — geometry, loads, boundary conditions, material inputs, mesh, convergence, numerical behaviour. <strong>Validation</strong> asks whether the model represents the real system adequately for its intended use.</p>
-
-          <h3 class="h-subsection mt5">What verification can establish</h3>
-          <ul class="tlist mt3">
-            <li>The equations being solved are the equations you intended to solve</li>
-            <li>The solution is numerically converged and stable against discretisation</li>
-            <li>The model satisfies equilibrium and passes hand-calculation checks</li>
-            <li>The conclusions are — or are not — sensitive to the uncertain inputs</li>
-          </ul>
-
-          <h3 class="h-subsection mt5">What validation adds</h3>
-          <p class="body mt3">Validation compares prediction against something independent: a component test, field measurements, strain data, vibration response, operating behaviour. The comparison is only meaningful if the intended use is stated first. A model validated for trend prediction has not thereby been validated for absolute life prediction.</p>
-
-          <div class="note note--amber mt4"><strong>What neither can establish:</strong> that the model answers a question nobody defined. Verification and validation confirm fitness for a stated use — they cannot tell you whether the use itself was the right one.</div>
-
-          <h3 class="h-subsection mt5">Confidence is graded, not binary</h3>
-          <p class="body mt3">Our evidence ladder makes this explicit: assumed input, calculated result, simulation result, measured result, validated result, released design. Confidence increases as independent evidence increases — and not every project needs to reach the last rung. Stating where a result actually sits is part of the engineering.</p>
-
-          <blockquote class="pull mt4">A model is trustworthy when its limits are as well documented as its results.</blockquote>
-
-          <p class="mt5"><a class="arrow-link" href="case-studies.html">See how this appears in the case studies <span aria-hidden="true">→</span></a></p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ====================================================== Article 03 -->
-<section class="section" style="background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)" id="article-3">
-  <div class="wrap">
-    <div class="grid">
-      <div style="grid-column:span 3">
-        <span class="mono">Methods</span>
-        <p class="caption mt2">2 min read<br>Konxis Engineering<br>2026</p>
-        <p class="mt4"><a class="arrow-link" href="insights.html">All articles <span aria-hidden="true">→</span></a></p>
-      </div>
-      <div style="grid-column:span 9">
-        <h2 class="display-page" style="font-size:clamp(30px,3.4vw,46px)">When nonlinear analysis is actually necessary</h2>
-        <p class="lede mt4">How to decide when the physics requires nonlinear behaviour and when a simpler model is better.</p>
-
-        <div class="measure mt5">
-          <p class="body">Nonlinear analysis is not a higher level of engineering. It is a specific response to a specific physical nonlinearity. The method should follow from the behaviour the answer depends on.</p>
-
-          <h3 class="h-subsection mt5">Four questions that decide it</h3>
-          <ul class="tlist mt3">
-            <li><strong>Does the load path change with load level?</strong> If contact opens, closes or slips during loading, the structure is a different structure at each increment.</li>
-            <li><strong>Does the material respond proportionally?</strong> Yielding, plasticity, hyperelasticity and damage mean stress is no longer proportional to strain.</li>
-            <li><strong>Do displacements change the loading?</strong> Large deformation alters geometry, equilibrium and — in buckling problems — whether equilibrium survives at all.</li>
-            <li><strong>Does history matter?</strong> Fatigue, preload sequences, cyclic plasticity and impact all depend on what happened before the current step.</li>
-          </ul>
-
-          <p class="body mt4">If the answer to all four is no, a linear model is not a compromise. It is the correct, proportionate tool — and it is easier to verify.</p>
-
-          <h3 class="h-subsection mt5">When simpler is better</h3>
-          <p class="body mt3">A nonlinear model multiplies the ways to be wrong: contact definitions, convergence parameters, load stepping, material characterisation. Every one of those needs evidence. A complex model that cannot be verified does not outperform a simple model that can — it merely moves the uncertainty somewhere less visible.</p>
-
-          <p class="body mt3">Often the right sequence is staged: an independent hand calculation to establish scale, a linear model to find the critical region, then nonlinearity introduced only where the physics demands it.</p>
-
-          <blockquote class="pull mt4">The objective is not the most complicated model. It is a model and evidence base that are appropriate for the decision.</blockquote>
-
-          <p class="body mt4">Sometimes the right conclusion is that a more complicated analysis is not necessary. Saying so is part of the job.</p>
-
-          <p class="mt5"><a class="arrow-link" href="capabilities.html#advanced">Advanced structural analysis <span aria-hidden="true">→</span></a></p>
-        </div>
+    <div class="rel-next">
+      <span class="eyebrow">Reference</span>
+      <h2 class="h-section">Terms and methods behind the articles</h2>
+      <p class="lede mt3">Every term used here is defined plainly, so a result can be discussed without ambiguity.</p>
+      <div class="rel-grid">
+        <a href="glossary.html"><span>Reference</span><strong>Engineering glossary</strong></a>
+        <a href="faq.html"><span>Reference</span><strong>Frequently asked questions</strong></a>
+        <a href="fea-model-review.html"><span>Service</span><strong>Independent FEA model review</strong></a>
+        <a href="structural-analysis.html"><span>Service</span><strong>Structural and nonlinear analysis</strong></a>
       </div>
     </div>
   </div>
@@ -242,29 +187,52 @@
           <img class="wordmark__mark" src="assets/konxis-mark.svg" width="36" height="36" alt="">
           <span class="wordmark__text">Konxis<small>Engineering</small></span>
         </a>
-        <p class="footer__tagline">Advanced engineering analysis for difficult mechanical problems.</p>
-        <p class="footer__tagline" style="margin-top:8px">Ahmedabad, India · Working across India.</p>
+        <p class="footer__tagline">Mechanical product development, design and engineering analysis.</p>
+        <p class="footer__tagline">Ahmedabad, India · Working across India.</p>
+        <ul class="footer__contact">
+          <li><a href="mailto:consult@konxis.com">consult@konxis.com</a></li>
+          <li><a href="https://www.linkedin.com/in/konxis-engineering-and-consultants-282970450" rel="noopener">LinkedIn</a></li>
+        </ul>
       </div>
+
       <div>
-        <h4>Navigate</h4>
+        <h4>Services</h4>
         <ul>
-          <li><a href="capabilities.html">Capabilities</a></li>
-          <li><a href="industries.html">Industries</a></li>
-          <li><a href="case-studies.html">Case Studies</a></li>
+          <li><a href="product-development.html">Product development</a></li>
+          <li><a href="design-consultancy.html">Design consultancy</a></li>
+          <li><a href="manufacturing-problem-solving.html">Manufacturing problem solving</a></li>
+          <li><a href="critical-parts-development.html">Critical parts development</a></li>
+          <li><a href="structural-analysis.html">Structural &amp; nonlinear FEA</a></li>
+          <li><a href="fatigue-analysis.html">Fatigue &amp; structural life</a></li>
+          <li><a href="vibration-analysis.html">Vibration &amp; dynamics</a></li>
+          <li><a href="fea-model-review.html">FEA model review</a></li>
+          <li><a href="mechanical-failure-analysis.html">Failure &amp; root-cause analysis</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Industries</h4>
+        <ul>
+          <li><a href="industrial-equipment-analysis.html">Industrial equipment</a></li>
+          <li><a href="automotive-structural-analysis.html">Automotive &amp; mobility</a></li>
+          <li><a href="aerospace-structural-analysis.html">Aerospace structures</a></li>
+          <li><a href="heavy-equipment-analysis.html">Heavy equipment &amp; energy</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="case-studies.html">Case studies</a></li>
           <li><a href="insights.html">Insights</a></li>
+          <li><a href="glossary.html">Glossary</a></li>
+          <li><a href="faq.html">FAQ</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
-      <div>
-        <h4>Contact</h4>
-        <ul>
-          <li><a href="mailto:consult@konxis.com">consult@konxis.com</a></li>
-          <li>Ahmedabad, India</li>
-          <li><a href="https://www.linkedin.com/in/konxis-engineering-and-consultants-282970450" rel="noopener">LinkedIn</a></li>
-        </ul>
-      </div>
     </div>
+
     <div class="footer__bottom">
       <div class="footer__legal">
         <a href="privacy.html">Privacy Policy</a>
@@ -272,10 +240,10 @@
         <span>© 2026 Konxis Engineering</span>
       </div>
     </div>
-    <p class="footer__note">All information exchanged in connection with an enquiry is treated as confidential and is not disclosed to third parties without consent. Case studies are labelled by evidence status: synthetic studies and literature-informed reconstructions use illustrative inputs and are not presented as completed client results. Konxis provides engineering analysis and technical support; it is not a certification or regulatory authority.</p>
+
+    <p class="footer__note">All information exchanged in connection with an enquiry is treated as confidential and is not disclosed to third parties without consent. Case studies are labelled by evidence status: synthetic studies and literature-informed reconstructions use illustrative inputs and are not presented as completed client results. Konxis provides engineering design, development and analysis support; it is not a certification or regulatory authority.</p>
   </div>
 </footer>
-
 
 </body>
 </html>

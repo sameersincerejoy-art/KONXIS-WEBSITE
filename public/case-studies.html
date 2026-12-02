@@ -3,9 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Engineering Case Studies | Konxis Engineering</title>
-<meta name="description" content="Explore selected engineering investigations in mechanism dynamics and fatigue engineering. Review concise findings and download the full technical studies.">
+<title>Engineering Case Studies: Design, FEA &amp; Fatigue | Konxis</title>
+<meta name="description" content="Two engineering studies showing how Konxis frames a question, what the calculations suggest and what limits still apply. Full technical studies available as PDFs.">
 <link rel="canonical" href="https://www.konxis.com/case-studies.html">
+<meta property="og:site_name" content="Konxis Engineering">
+<meta property="og:locale" content="en_IN">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Engineering Case Studies: Design, FEA &amp; Fatigue | Konxis">
+<meta property="og:description" content="Two engineering studies showing how Konxis frames a question, what the calculations suggest and what limits still apply. Full technical studies available as PDFs.">
+<meta property="og:url" content="https://www.konxis.com/case-studies.html">
+<meta property="og:image" content="https://www.konxis.com/assets/images/fatigue-study.webp">
+<meta property="og:image:width" content="1536">
+<meta property="og:image:height" content="1024">
+<meta property="og:image:alt" content="Alternator bracket arrangement used in the fatigue case study">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Engineering Case Studies: Design, FEA &amp; Fatigue | Konxis">
+<meta name="twitter:description" content="Two engineering studies showing how Konxis frames a question, what the calculations suggest and what limits still apply. Full technical studies available as PDFs.">
+<meta name="twitter:image" content="https://www.konxis.com/assets/images/fatigue-study.webp">
+<meta name="twitter:image:alt" content="Alternator bracket arrangement used in the fatigue case study">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Xmind:wght@400..700&display=swap" rel="stylesheet">
@@ -14,6 +29,59 @@
 <link rel="stylesheet" href="brand.css">
 <link rel="icon" href="assets/konxis-mark.svg" type="image/svg+xml">
 <script src="main.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.konxis.com/case-studies.html#page",
+      "url": "https://www.konxis.com/case-studies.html",
+      "name": "Engineering Case Studies: FEA & Fatigue Investigations | Konxis",
+      "description": "Two engineering studies showing how Konxis frames a question, what the calculations suggest and what limits still apply. Full technical studies available as PDFs.",
+      "isPartOf": {
+        "@id": "https://www.konxis.com/#website"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.konxis.com/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.konxis.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Case studies",
+          "item": "https://www.konxis.com/case-studies.html"
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "High-speed cam–follower redesign: contact loss at 260 rpm",
+          "url": "https://www.konxis.com/case-studies.html#cam-follower"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Alternator bracket fatigue: cracking after a static strength pass",
+          "url": "https://www.konxis.com/case-studies.html#alternator-bracket"
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body class="editorial">
 
@@ -29,16 +97,25 @@
 
     <nav class="nav" id="primary-nav" aria-label="Primary">
       <a href="index.html">Home</a>
-      <a href="capabilities.html">Capabilities</a>
+      <a href="capabilities.html">Services</a>
       <a href="industries.html">Industries</a>
       <a href="case-studies.html" class="is-active" aria-current="page">Case Studies</a>
       <a href="insights.html">Insights</a>
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
-      <a class="btn btn--primary nav__cta" href="contact.html#intake-form">Discuss a problem</a>
+      <a class="btn btn--primary nav__cta" href="contact.html#intake-form">Discuss a project</a>
     </nav>
   </div>
 </header>
+
+<nav class="crumbs" aria-label="Breadcrumb">
+  <div class="wrap">
+    <ol>
+      <li><a href="index.html">Home</a></li>
+      <li aria-current="page">Case studies</li>
+    </ol>
+  </div>
+</nav>
 
 <main id="main" tabindex="-1">
 
@@ -46,7 +123,7 @@
 <section class="page-head">
   <div class="wrap">
     <span class="eyebrow">Case studies</span>
-    <h1 class="display-page display-page--single">Engineering investigations.</h1>
+    <h1 class="display-page display-page--single">Engineering studies.</h1>
     <p class="lede mt4">See how Konxis approaches an engineering question, what the calculations suggest, and what would still need to be tested.</p>
   </div>
 </section>
@@ -57,6 +134,7 @@
     <nav class="study-index" aria-label="Jump to an investigation">
       <a href="#cam-follower">Cam–follower redesign</a>
       <a href="#alternator-bracket">Alternator bracket fatigue</a>
+      <a href="faq.html">How studies are labelled</a>
     </nav>
 
     <div class="cs-grid study-ledger">
@@ -250,29 +328,52 @@
           <img class="wordmark__mark" src="assets/konxis-mark.svg" width="36" height="36" alt="">
           <span class="wordmark__text">Konxis<small>Engineering</small></span>
         </a>
-        <p class="footer__tagline">Advanced engineering analysis for difficult mechanical problems.</p>
-        <p class="footer__tagline" style="margin-top:8px">Ahmedabad, India · Working across India.</p>
+        <p class="footer__tagline">Mechanical product development, design and engineering analysis.</p>
+        <p class="footer__tagline">Ahmedabad, India · Working across India.</p>
+        <ul class="footer__contact">
+          <li><a href="mailto:consult@konxis.com">consult@konxis.com</a></li>
+          <li><a href="https://www.linkedin.com/in/konxis-engineering-and-consultants-282970450" rel="noopener">LinkedIn</a></li>
+        </ul>
       </div>
+
       <div>
-        <h4>Navigate</h4>
+        <h4>Services</h4>
         <ul>
-          <li><a href="capabilities.html">Capabilities</a></li>
-          <li><a href="industries.html">Industries</a></li>
-          <li><a href="case-studies.html">Case Studies</a></li>
+          <li><a href="product-development.html">Product development</a></li>
+          <li><a href="design-consultancy.html">Design consultancy</a></li>
+          <li><a href="manufacturing-problem-solving.html">Manufacturing problem solving</a></li>
+          <li><a href="critical-parts-development.html">Critical parts development</a></li>
+          <li><a href="structural-analysis.html">Structural &amp; nonlinear FEA</a></li>
+          <li><a href="fatigue-analysis.html">Fatigue &amp; structural life</a></li>
+          <li><a href="vibration-analysis.html">Vibration &amp; dynamics</a></li>
+          <li><a href="fea-model-review.html">FEA model review</a></li>
+          <li><a href="mechanical-failure-analysis.html">Failure &amp; root-cause analysis</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Industries</h4>
+        <ul>
+          <li><a href="industrial-equipment-analysis.html">Industrial equipment</a></li>
+          <li><a href="automotive-structural-analysis.html">Automotive &amp; mobility</a></li>
+          <li><a href="aerospace-structural-analysis.html">Aerospace structures</a></li>
+          <li><a href="heavy-equipment-analysis.html">Heavy equipment &amp; energy</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="case-studies.html">Case studies</a></li>
           <li><a href="insights.html">Insights</a></li>
+          <li><a href="glossary.html">Glossary</a></li>
+          <li><a href="faq.html">FAQ</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
-      <div>
-        <h4>Contact</h4>
-        <ul>
-          <li><a href="mailto:consult@konxis.com">consult@konxis.com</a></li>
-          <li>Ahmedabad, India</li>
-          <li><a href="https://www.linkedin.com/in/konxis-engineering-and-consultants-282970450" rel="noopener">LinkedIn</a></li>
-        </ul>
-      </div>
     </div>
+
     <div class="footer__bottom">
       <div class="footer__legal">
         <a href="privacy.html">Privacy Policy</a>
@@ -280,7 +381,8 @@
         <span>© 2026 Konxis Engineering</span>
       </div>
     </div>
-    <p class="footer__note">All information exchanged in connection with an enquiry is treated as confidential and is not disclosed to third parties without consent. Case studies are labelled by evidence status: synthetic studies and literature-informed reconstructions use illustrative inputs and are not presented as completed client results. Konxis provides engineering analysis and technical support; it is not a certification or regulatory authority.</p>
+
+    <p class="footer__note">All information exchanged in connection with an enquiry is treated as confidential and is not disclosed to third parties without consent. Case studies are labelled by evidence status: synthetic studies and literature-informed reconstructions use illustrative inputs and are not presented as completed client results. Konxis provides engineering design, development and analysis support; it is not a certification or regulatory authority.</p>
   </div>
 </footer>
 

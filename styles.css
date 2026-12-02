@@ -402,10 +402,14 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 .footer__top {
   display: grid;
-  grid-template-columns: 1.4fr 1fr 1fr;
-  gap: var(--s6);
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: var(--s5) var(--s6);
   padding-bottom: var(--s6);
   border-bottom: 1px solid var(--line-dark);
+}
+
+@media (max-width: 1040px) {
+  .footer__top { grid-template-columns: 1.4fr 1fr 1fr; }
 }
 
 .footer__brand .wordmark { color: #FFF; }

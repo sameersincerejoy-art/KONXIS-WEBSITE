@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Engineering Glossary: FEA, Fatigue &amp; V&amp;V Terms | Konxis</title>
+<meta name="description" content="Plain definitions of finite element, fatigue, dynamics, materials and verification terms — written so a result can be discussed without ambiguity.">
+<link rel="canonical" href="https://www.konxis.com/glossary.html">
+<meta property="og:site_name" content="Konxis Engineering">
+<meta property="og:locale" content="en_IN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Engineering Analysis Glossary: FEA, Fatigue &amp; V&amp;V Terms | Konxis">
+<meta property="og:description" content="Plain definitions of finite element, fatigue, dynamics, materials and verification terms.">
+<meta property="og:url" content="https://www.konxis.com/glossary.html">
+<meta property="og:image" content="https://www.konxis.com/assets/images/cam-study.webp">
+<meta property="og:image:width" content="1536">
+<meta property="og:image:height" content="1024">
+<meta property="og:image:alt" content="Engineering study illustrating analysis terminology">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Engineering Analysis Glossary | Konxis">
+<meta name="twitter:description" content="Plain definitions of FEA, fatigue, dynamics, materials and verification terms.">
+<meta name="twitter:image" content="https://www.konxis.com/assets/images/cam-study.webp">
+<meta name="twitter:image:alt" content="Engineering study illustrating analysis terminology">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Xmind:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=9c3711dfa7d799c9d592909b15026f3d">
+<link rel="stylesheet" href="editorial.css">
+<link rel="stylesheet" href="brand.css">
+<link rel="icon" href="assets/konxis-mark.svg" type="image/svg+xml">
+<script src="main.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.konxis.com/glossary.html#page",
+      "url": "https://www.konxis.com/glossary.html",
+      "name": "Engineering analysis glossary",
+      "isPartOf": { "@id": "https://www.konxis.com/#website" },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.konxis.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Glossary", "item": "https://www.konxis.com/glossary.html" }
+      ]
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://www.konxis.com/glossary.html#termset",
+      "name": "Konxis engineering analysis glossary",
+      "description": "Definitions of finite element analysis, fatigue, dynamics, materials and verification terminology.",
+      "hasDefinedTerm": [
+        { "@type": "DefinedTerm", "name": "Finite element analysis (FEA)", "url": "https://www.konxis.com/glossary.html#fea" },
+        { "@type": "DefinedTerm", "name": "Mesh", "url": "https://www.konxis.com/glossary.html#mesh" },
+        { "@type": "DefinedTerm", "name": "Convergence", "url": "https://www.konxis.com/glossary.html#convergence" },
+        { "@type": "DefinedTerm", "name": "Boundary condition", "url": "https://www.konxis.com/glossary.html#boundary-condition" },
+        { "@type": "DefinedTerm", "name": "Load path", "url": "https://www.konxis.com/glossary.html#load-path" },
+        { "@type": "DefinedTerm", "name": "Stress singularity", "url": "https://www.konxis.com/glossary.html#stress-singularity" },
+        { "@type": "DefinedTerm", "name": "Nonlinear analysis", "url": "https://www.konxis.com/glossary.html#nonlinear-analysis" },
+        { "@type": "DefinedTerm", "name": "Fatigue", "url": "https://www.konxis.com/glossary.html#fatigue" },
+        { "@type": "DefinedTerm", "name": "Load spectrum", "url": "https://www.konxis.com/glossary.html#load-spectrum" },
+        { "@type": "DefinedTerm", "name": "Miner's rule", "url": "https://www.konxis.com/glossary.html#miners-rule" },
+        { "@type": "DefinedTerm", "name": "Damage tolerance", "url": "https://www.konxis.com/glossary.html#damage-tolerance" },
+        { "@type": "DefinedTerm", "name": "Natural frequency", "url": "https://www.konxis.com/glossary.html#natural-frequency" },
+        { "@type": "DefinedTerm", "name": "Resonance", "url": "https://www.konxis.com/glossary.html#resonance" },
+        { "@type": "DefinedTerm", "name": "Buckling", "url": "https://www.konxis.com/glossary.html#buckling" },
+        { "@type": "DefinedTerm", "name": "Laminate lay-up", "url": "https://www.konxis.com/glossary.html#layup" },
+        { "@type": "DefinedTerm", "name": "Delamination", "url": "https://www.konxis.com/glossary.html#delamination" },
+        { "@type": "DefinedTerm", "name": "Verification", "url": "https://www.konxis.com/glossary.html#verification" },
+        { "@type": "DefinedTerm", "name": "Validation", "url": "https://www.konxis.com/glossary.html#validation" },
+        { "@type": "DefinedTerm", "name": "Sensitivity study", "url": "https://www.konxis.com/glossary.html#sensitivity-study" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="editorial">
+
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="header">
+  <div class="header__inner">
+    <a class="wordmark" href="index.html" aria-label="Konxis Engineering — home">
+      <img class="wordmark__mark" src="assets/konxis-mark.svg" width="36" height="36" alt="">
+      <span class="wordmark__text">Konxis<small>Engineering</small></span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-controls="primary-nav" aria-expanded="false"><span>Menu</span><span class="nav-toggle__bars" aria-hidden="true"></span></button>
+
+    <nav class="nav" id="primary-nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="capabilities.html">Services</a>
+      <a href="industries.html">Industries</a>
+      <a href="case-studies.html">Case Studies</a>
+      <a href="insights.html">Insights</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a class="btn btn--primary nav__cta" href="contact.html#intake-form">Discuss a project</a>
+    </nav>
+  </div>
+</header>
+
+<nav class="crumbs" aria-label="Breadcrumb">
+  <div class="wrap">
+    <ol>
+      <li><a href="index.html">Home</a></li>
+      <li aria-current="page">Glossary</li>
+    </ol>
+  </div>
+</nav>
+
+<main id="main" tabindex="-1">
+
+<section class="page-head">
+  <div class="wrap">
+    <span class="eyebrow">Reference</span>
+    <h1 class="display-page">Engineering analysis glossary.</h1>
+    <p class="lede mt4">The terms that decide whether an engineering result can be discussed precisely. Defined plainly, because most disagreements about an analysis are disagreements about what a word meant.</p>
+    <nav class="glossary__jump mt5" aria-label="Glossary sections">
+      <a href="#fundamentals">Fundamentals</a>
+      <a href="#failure">Failure &amp; fatigue</a>
+      <a href="#dynamics">Dynamics &amp; stability</a>
+      <a href="#materials">Materials &amp; composites</a>
+      <a href="#verification">Verification &amp; validation</a>
+    </nav>
+  </div>
+</section>
+
+<section class="section" id="fundamentals">
+  <div class="wrap">
+    <span class="eyebrow">01 · Fundamentals</span>
+    <h2 class="h-section">Finite element and structural analysis</h2>
+    <dl class="terms mt5">
+      <div class="term"><dt id="fea">Finite element analysis (FEA)</dt><dd>A numerical method that divides a structure into small elements, solves the governing equations over each one, and assembles the results into an approximate solution for the whole. It answers the question it was set up to answer — which is not always the question that was asked.</dd></div>
+      <div class="term"><dt id="mesh">Mesh</dt><dd>The arrangement of elements approximating the geometry. Mesh density controls where the solution can vary, and therefore which gradients can be represented. A fine mesh in the wrong region is expensive and useless.</dd></div>
+      <div class="term"><dt id="convergence">Convergence</dt><dd>A numerical statement that further refinement changes the result by less than a chosen tolerance. Convergence says the discretised equations have been solved consistently. It does not say those equations describe the real component.</dd></div>
+      <div class="term"><dt id="boundary-condition">Boundary condition</dt><dd>How the structure is restrained and loaded. Usually the largest source of error in an otherwise well-built model, because a fixed bolt face or a symmetry plane can suppress exactly the deformation the investigation needs to see.</dd></div>
+      <div class="term"><dt id="load-path">Load path</dt><dd>The route a load takes through a structure to its reactions. Changing a material, a joint or a bracket changes the load path — which is why a local change can create a distant problem.</dd></div>
+      <div class="term"><dt id="stress-concentration">Stress concentration</dt><dd>Local stress increase caused by a geometric feature such as a hole, fillet, notch or section change. Measured by a concentration factor relative to a nominal stress, and a usual initiation site for fatigue.</dd></div>
+      <div class="term"><dt id="stress-singularity">Stress singularity</dt><dd>A point where the mathematical stress is unbounded — a sharp re-entrant corner, a point load, a rigid constraint edge. The value rises without limit as the mesh is refined, so the peak nodal stress there is a mesh property, not a physical stress.</dd></div>
+      <div class="term"><dt id="submodelling">Submodelling</dt><dd>Re-analysing a small region with boundary conditions taken from a coarser global model. Used to resolve a detail — a weld toe, a contact patch, a notch — without building the entire assembly at that density.</dd></div>
+      <div class="term"><dt id="linear-static">Linear static analysis</dt><dd>The proportionate tool when displacements are small, the material stays proportional and the load path does not change with load level. Under those conditions it is not a compromise; it is the correct choice, and it is easier to verify.</dd></div>
+      <div class="term"><dt id="nonlinear-analysis">Nonlinear analysis</dt><dd>Analysis in which stiffness depends on the current state — through contact, material behaviour, large deformation or history. It is a response to specific physics, not a higher tier of engineering. See <a href="when-nonlinear-analysis-is-needed.html">when nonlinear analysis is necessary</a>.</dd></div>
+      <div class="term"><dt id="contact-nonlinearity">Contact nonlinearity</dt><dd>Behaviour where surfaces touch, separate or slide. The structure is literally a different structure at each load increment, and the load path depends on the contact state rather than the geometry alone.</dd></div>
+      <div class="term"><dt id="geometric-nonlinearity">Geometric nonlinearity</dt><dd>Where deformation changes the geometry enough to alter equilibrium — stiffening in a stretched membrane, softening in a compressed column. Required whenever displacements are not small relative to the structure.</dd></div>
+      <div class="term"><dt id="material-nonlinearity">Material nonlinearity</dt><dd>Where stress is not proportional to strain: yielding, plasticity, hyperelasticity, creep or damage. The material's own behaviour becomes part of what has to be characterised and evidenced.</dd></div>
+      <div class="term"><dt id="explicit-dynamics">Explicit dynamics</dt><dd>A time-stepping approach suited to short-duration, high-rate events such as impact and drop. Stability of the solution depends on the time step, which depends on the smallest element — a modelling constraint that shapes the whole approach.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section section--band" id="failure">
+  <div class="wrap">
+    <span class="eyebrow">02 · Failure &amp; fatigue</span>
+    <h2 class="h-section">Why parts break</h2>
+    <dl class="terms mt5">
+      <div class="term"><dt id="failure-mechanism">Failure mechanism</dt><dd>The physical process that produced the failure: fatigue, overload, creep, wear, corrosion, instability or a combination. Identifying it is the difference between fixing a cause and fixing a symptom.</dd></div>
+      <div class="term"><dt id="root-cause">Root cause analysis</dt><dd>Working back from the observed damage to the condition that allowed it — at the design, manufacturing or operating level. A root cause that stops at "the part cracked" has not reached the design decision.</dd></div>
+      <div class="term"><dt id="fatigue">Fatigue</dt><dd>Damage and cracking under repeated stress, at levels individually below the static strength. Governed by stress range, mean stress, local detail and surface condition rather than by peak load. See <a href="fatigue-analysis.html">fatigue analysis</a>.</dd></div>
+      <div class="term"><dt id="stress-range">Stress range</dt><dd>The difference between maximum and minimum stress in a cycle. The primary driver in stress-life assessment — a fact that makes a single peak-load case an incomplete fatigue input.</dd></div>
+      <div class="term"><dt id="mean-stress">Mean stress</dt><dd>The average stress of a cycle. A tensile mean reduces allowable range; a compressive mean increases it. Ignoring it is one of the common reasons a calculated life is optimistic.</dd></div>
+      <div class="term"><dt id="sn-curve">S–N curve</dt><dd>Stress range against cycles to failure for a given detail or material, derived from test data. Applicability depends on the material, the surface condition and the detail being represented — not on the curve alone.</dd></div>
+      <div class="term"><dt id="strain-life">Strain–life (ε–N)</dt><dd>An assessment approach based on local strain, used where local yielding occurs — short-life, high-amplitude or low-cycle thermal loading. More data-intensive than stress-life and justified only when local plasticity governs.</dd></div>
+      <div class="term"><dt id="notch-factor">Fatigue notch factor</dt><dd>A factor describing how much a geometric feature reduces fatigue strength, as distinct from the elastic stress concentration factor. The two are not interchangeable, and treating them as such is a common error.</dd></div>
+      <div class="term"><dt id="load-spectrum">Load spectrum</dt><dd>The distribution of load cycles a component actually experiences. The most frequently missing input in a fatigue assessment, and the one that most often determines whether the answer means anything.</dd></div>
+      <div class="term"><dt id="rainflow">Rainflow counting</dt><dd>An algorithm that reduces an irregular load history into a set of discrete cycles and ranges suitable for damage accumulation. Necessary because real service loading is not a constant-amplitude test.</dd></div>
+      <div class="term"><dt id="miners-rule">Miner's rule (Palmgren–Miner)</dt><dd>A linear damage-accumulation rule summing the fraction of life consumed by each stress range block. Simple, widely used, and known to be approximate where load sequence matters.</dd></div>
+      <div class="term"><dt id="crack-growth">Crack growth</dt><dd>Extension of an existing crack under cyclic loading, often described by a relationship between growth rate per cycle and stress intensity range. The basis for remaining-life estimates and inspection intervals.</dd></div>
+      <div class="term"><dt id="fracture-toughness">Fracture toughness</dt><dd>A material's resistance to crack extension under load. Determines the crack size at which fast fracture becomes possible, and therefore what flaw size is tolerable.</dd></div>
+      <div class="term"><dt id="stress-intensity">Stress intensity factor</dt><dd>A parameter describing the stress field near a crack tip, dependent on applied stress, crack size and geometry. The governing quantity in fracture-mechanics assessment rather than nominal stress.</dd></div>
+      <div class="term"><dt id="damage-tolerance">Damage tolerance</dt><dd>The philosophy that a structure may contain flaws and must remain safe between inspections. Requires a credible flaw assumption, a growth calculation and a defensible inspection interval — not just a pass or fail result.</dd></div>
+      <div class="term"><dt id="residual-strength">Residual strength</dt><dd>The load a cracked structure can still carry before fast fracture. Used together with crack growth to define the inspection interval rather than the design life alone.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section" id="dynamics">
+  <div class="wrap">
+    <span class="eyebrow">03 · Dynamics &amp; stability</span>
+    <h2 class="h-section">Response and threshold</h2>
+    <dl class="terms mt5">
+      <div class="term"><dt id="natural-frequency">Natural frequency</dt><dd>A frequency at which a structure responds with amplified motion for a given excitation. Calculated from mass and stiffness, which means it depends on the joint and boundary assumptions as much as on the geometry.</dd></div>
+      <div class="term"><dt id="mode-shape">Mode shape</dt><dd>The deformation pattern associated with a natural frequency. Indicates where the structure moves and therefore where a change of stiffness, mass or damping will be effective.</dd></div>
+      <div class="term"><dt id="modal-analysis">Modal analysis</dt><dd>Determination of natural frequencies and mode shapes, by calculation or by measurement. A frequency match between model and test supports a hypothesis; it does not confirm the mechanism. See <a href="vibration-analysis.html">vibration analysis</a>.</dd></div>
+      <div class="term"><dt id="resonance">Resonance</dt><dd>Operation where the excitation frequency coincides with a natural frequency, producing large response for modest input. The practical question is usually the margin to resonance across the operating range, not whether resonance exists.</dd></div>
+      <div class="term"><dt id="damping">Damping</dt><dd>Energy dissipation that limits response amplitude. Often the least well-characterised quantity in a dynamic model, and frequently the one that decides whether calculated amplitudes are usable.</dd></div>
+      <div class="term"><dt id="frequency-response">Frequency response</dt><dd>Response amplitude and phase across a range of excitation frequencies. Shows not just where resonance occurs but how sharply, which determines how sensitive the machine is to small speed changes.</dd></div>
+      <div class="term"><dt id="critical-speed">Critical speed</dt><dd>An operating speed at which a rotating system responds strongly, typically where an excitation order crosses a natural frequency. Defines practical operating limits for rotating machinery.</dd></div>
+      <div class="term"><dt id="buckling">Buckling</dt><dd>Loss of stability in a compressed member or thin-walled structure, occurring at a load below the material's compressive strength. A stability phenomenon rather than a strength one, and highly sensitive to shape.</dd></div>
+      <div class="term"><dt id="eigenvalue-buckling">Eigenvalue buckling</dt><dd>A linearised estimate of the load at which a perfect structure becomes unstable. An upper bound on an idealised geometry, not necessarily the collapse load of a real one.</dd></div>
+      <div class="term"><dt id="post-buckling">Post-buckling</dt><dd>Behaviour after the initial instability, which may retain substantial capacity — or collapse sharply, depending on the structure. Needed wherever the answer depends on what happens beyond the first critical point.</dd></div>
+      <div class="term"><dt id="imperfection-sensitivity">Imperfection sensitivity</dt><dd>How much the collapse load falls because of initial geometric imperfection, residual stress or load eccentricity. Determines whether an eigenvalue result can be used as a design margin.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section section--band" id="materials">
+  <div class="wrap">
+    <span class="eyebrow">04 · Materials &amp; composites</span>
+    <h2 class="h-section">When the material is not a single number</h2>
+    <dl class="terms mt5">
+      <div class="term"><dt id="isotropic">Isotropic and orthotropic</dt><dd>Isotropic materials behave the same in every direction; orthotropic materials have direction-dependent properties. A composite is strongly orthotropic, so treating it as isotropic discards the behaviour that governs the answer.</dd></div>
+      <div class="term"><dt id="lamina-laminate">Lamina and laminate</dt><dd>A lamina is a single ply with a fibre direction; a laminate is a stack of plies at chosen orientations. The stack sequence, not just the fibre content, determines stiffness and strength.</dd></div>
+      <div class="term"><dt id="layup">Laminate lay-up</dt><dd>The ply orientations, order and thicknesses making up a laminate. Shown as a stacking sequence, and central to any composite analysis because it defines the direction-dependent response.</dd></div>
+      <div class="term"><dt id="delamination">Delamination</dt><dd>Separation between plies. A characteristic composite failure mode caused by out-of-plane stress, impact or manufacturing defects, and often invisible from the outside.</dd></div>
+      <div class="term"><dt id="allowable">Allowable (A- or B-basis)</dt><dd>A statistically derived strength value with an associated probability of exceedance, rather than a test average. The difference between a design margin and an optimistic number.</dd></div>
+      <div class="term"><dt id="failure-criterion">Failure criterion</dt><dd>A rule predicting failure initiation from a multiaxial stress state — Tsai–Wu, Hashin, maximum stress and others. Different criteria predict different modes, so the choice should follow the failure mode being assessed.</dd></div>
+      <div class="term"><dt id="sandwich">Sandwich structure</dt><dd>Two thin facesheets separated by a lightweight core. Efficient in bending but introduces its own failure modes — facesheet wrinkling, core shear, core indentation — which may govern before a facesheet stress limit is reached.</dd></div>
+      <div class="term"><dt id="material-calibration">Material model calibration</dt><dd>Fitting a constitutive model's parameters to test data. Necessary for nonlinear materials, and only as credible as the test data and the range over which it applies.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section" id="verification">
+  <div class="wrap">
+    <span class="eyebrow">05 · Verification &amp; validation</span>
+    <h2 class="h-section">What a result actually establishes</h2>
+    <dl class="terms mt5">
+      <div class="term"><dt id="verification">Verification</dt><dd>Establishing that the analysis has been set up and solved correctly: geometry, loads, boundary conditions, materials, mesh, convergence and numerical behaviour. Answers whether the right equations were solved.</dd></div>
+      <div class="term"><dt id="validation">Validation</dt><dd>Establishing that the model represents the real system adequately for its intended use, typically by comparison with test or measurement. Answers whether the right question was modelled. See <a href="what-makes-a-simulation-trustworthy.html">what makes a simulation trustworthy</a>.</dd></div>
+      <div class="term"><dt id="sensitivity-study">Sensitivity study</dt><dd>Re-running the analysis with the uncertain inputs varied, to show which ones change the conclusion. More useful than a single precise number, because it shows where evidence actually matters.</dd></div>
+      <div class="term"><dt id="uncertainty">Uncertainty assessment</dt><dd>Characterising the range and sources of uncertainty in inputs and results — numerical, parametric, model-form and experimental. Distinct from a safety factor, which is a design decision rather than a measurement of uncertainty.</dd></div>
+      <div class="term"><dt id="test-correlation">Test–analysis correlation</dt><dd>Comparing prediction with measurement at defined locations and conditions. Only meaningful if the intended use and the comparison quantity are stated first; a good trend match is not the same as a validated absolute value.</dd></div>
+      <div class="term"><dt id="code-vv">Code-based V&amp;V practice</dt><dd>Applying an established verification and validation framework — such as ASME's V&amp;V guidance for computational solid mechanics — to structure the evidence and its limitations. A framework for discipline, not a certification.</dd></div>
+    </dl>
+
+    <div class="rel-next mt6">
+      <span class="eyebrow">Use the terms</span>
+      <h2 class="h-section">Where these definitions apply</h2>
+      <div class="rel-grid">
+        <a href="structural-analysis.html"><span>Service</span><strong>Structural &amp; nonlinear FEA</strong></a>
+        <a href="fatigue-analysis.html"><span>Service</span><strong>Fatigue &amp; structural life</strong></a>
+        <a href="fea-model-review.html"><span>Service</span><strong>Independent FEA model review</strong></a>
+        <a href="faq.html"><span>Reference</span><strong>Frequently asked questions</strong></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="wordmark" href="index.html">
+          <img class="wordmark__mark" src="assets/konxis-mark.svg" width="36" height="36" alt="">
+          <span class="wordmark__text">Konxis<small>Engineering</small></span>
+        </a>
+        <p class="footer__tagline">Mechanical product development, design and engineering analysis.</p>
+        <p class="footer__tagline">Ahmedabad, India · Working across India.</p>
+        <ul class="footer__contact">
+          <li><a href="mailto:consult@konxis.com">consult@konxis.com</a></li>
+          <li><a href="https://www.linkedin.com/in/konxis-engineering-and-consultants-282970450" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="product-development.html">Product development</a></li>
+          <li><a href="design-consultancy.html">Design consultancy</a></li>
+          <li><a href="manufacturing-problem-solving.html">Manufacturing problem solving</a></li>
+          <li><a href="critical-parts-development.html">Critical parts development</a></li>
+          <li><a href="structural-analysis.html">Structural &amp; nonlinear FEA</a></li>
+          <li><a href="fatigue-analysis.html">Fatigue &amp; structural life</a></li>
+          <li><a href="vibration-analysis.html">Vibration &amp; dynamics</a></li>
+          <li><a href="fea-model-review.html">FEA model review</a></li>
+          <li><a href="mechanical-failure-analysis.html">Failure &amp; root-cause analysis</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Industries</h4>
+        <ul>
+          <li><a href="industrial-equipment-analysis.html">Industrial equipment</a></li>
+          <li><a href="automotive-structural-analysis.html">Automotive &amp; mobility</a></li>
+          <li><a href="aerospace-structural-analysis.html">Aerospace structures</a></li>
+          <li><a href="heavy-equipment-analysis.html">Heavy equipment &amp; energy</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="case-studies.html">Case studies</a></li>
+          <li><a href="insights.html">Insights</a></li>
+          <li><a href="glossary.html">Glossary</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="footer__legal">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Engagement</a>
+        <span>© 2026 Konxis Engineering</span>
+      </div>
+    </div>
+
+    <p class="footer__note">All information exchanged in connection with an enquiry is treated as confidential and is not disclosed to third parties without consent. Case studies are labelled by evidence status: synthetic studies and literature-informed reconstructions use illustrative inputs and are not presented as completed client results. Konxis provides engineering design, development and analysis support; it is not a certification or regulatory authority.</p>
+  </div>
+</footer>
+
+</body>
+</html>

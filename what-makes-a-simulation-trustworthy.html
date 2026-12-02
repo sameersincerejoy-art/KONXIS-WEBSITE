@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Makes a Simulation Trustworthy? | Konxis Engineering</title>
+<meta name="description" content="Verification and validation answer different questions, and neither proves a model is right. What each can establish, and why confidence is graded.">
+<link rel="canonical" href="https://www.konxis.com/what-makes-a-simulation-trustworthy.html">
+<meta property="og:site_name" content="Konxis Engineering">
+<meta property="og:locale" content="en_IN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="What Makes a Simulation Trustworthy? | Konxis Engineering">
+<meta property="og:description" content="Verification and validation answer different questions, and neither proves a model is right.">
+<meta property="og:url" content="https://www.konxis.com/what-makes-a-simulation-trustworthy.html">
+<meta property="og:image" content="https://www.konxis.com/assets/images/cam-study.webp">
+<meta property="og:image:width" content="1536">
+<meta property="og:image:height" content="1024">
+<meta property="og:image:alt" content="Engineering model study illustrating simulation verification">
+<meta property="article:published_time" content="2026-12-02">
+<meta property="article:section" content="Verification &amp; validation">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="What Makes a Simulation Trustworthy? | Konxis">
+<meta name="twitter:description" content="Verification, validation and why confidence is graded rather than binary.">
+<meta name="twitter:image" content="https://www.konxis.com/assets/images/cam-study.webp">
+<meta name="twitter:image:alt" content="Engineering model study illustrating simulation verification">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Xmind:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=9c3711dfa7d799c9d592909b15026f3d">
+<link rel="stylesheet" href="editorial.css">
+<link rel="stylesheet" href="brand.css">
+<link rel="icon" href="assets/konxis-mark.svg" type="image/svg+xml">
+<script src="main.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.konxis.com/what-makes-a-simulation-trustworthy.html#article",
+      "headline": "What makes a simulation trustworthy?",
+      "description": "Verification and validation answer different questions, and neither proves a model is right. What each can establish, and why confidence is graded.",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "inLanguage": "en",
+      "articleSection": "Verification and validation",
+      "author": { "@id": "https://www.konxis.com/#organization" },
+      "publisher": { "@id": "https://www.konxis.com/#organization" },
+      "mainEntityOfPage": { "@id": "https://www.konxis.com/what-makes-a-simulation-trustworthy.html#page" },
+      "image": "https://www.konxis.com/assets/images/cam-study.webp"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.konxis.com/what-makes-a-simulation-trustworthy.html#page",
+      "url": "https://www.konxis.com/what-makes-a-simulation-trustworthy.html",
+      "isPartOf": { "@id": "https://www.konxis.com/#website" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.konxis.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Insights", "item": "https://www.konxis.com/insights.html" },
+        { "@type": "ListItem", "position": 3, "name": "What makes a simulation trustworthy?", "item": "https://www.konxis.com/what-makes-a-simulation-trustworthy.html" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="editorial">
+
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="header">
+  <div class="header__inner">
+    <a class="wordmark" href="index.html" aria-label="Konxis Engineering — home">
+      <img class="wordmark__mark" src="assets/konxis-mark.svg" width="36" height="36" alt="">
+      <span class="wordmark__text">Konxis<small>Engineering</small></span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-controls="primary-nav" aria-expanded="false"><span>Menu</span><span class="nav-toggle__bars" aria-hidden="true"></span></button>
+
+    <nav class="nav" id="primary-nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="capabilities.html">Services</a>
+      <a href="industries.html">Industries</a>
+      <a href="case-studies.html">Case Studies</a>
+      <a href="insights.html" class="is-active" aria-current="page">Insights</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a class="btn btn--primary nav__cta" href="contact.html#intake-form">Discuss a project</a>
+    </nav>
+  </div>
+</header>
+
+<nav class="crumbs" aria-label="Breadcrumb">
+  <div class="wrap">
+    <ol>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="insights.html">Insights</a></li>
+      <li aria-current="page">Simulation trust</li>
+    </ol>
+  </div>
+</nav>
+
+<main id="main" tabindex="-1">
+
+<section class="page-head">
+  <div class="wrap">
+    <span class="eyebrow">Verification &amp; validation</span>
+    <h1 class="display-page display-page--single">What makes a simulation trustworthy?</h1>
+    <p class="lede mt4">What verification and validation can establish — and what they cannot.</p>
+    <div class="article-meta">
+      <span>Konxis Engineering</span>
+      <span>2 min read</span>
+      <time datetime="2026-12-02">2 December 2026</time>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="measure">
+      <p class="body">Trust is not a property of a model. It is a relationship between a model, a specific use, and the evidence available to support that use.</p>
+
+      <p class="body mt3">Two distinct questions are usually mixed together. <strong>Verification</strong> asks whether the analysis has been set up and solved correctly — geometry, loads, boundary conditions, material inputs, mesh, convergence, numerical behaviour. <strong>Validation</strong> asks whether the model represents the real system adequately for its intended use.</p>
+
+      <h2 class="h-subsection mt5">What verification can establish</h2>
+      <ul class="tlist mt3">
+        <li>The equations being solved are the equations you intended to solve</li>
+        <li>The solution is numerically converged and stable against discretisation</li>
+        <li>The model satisfies equilibrium and passes hand-calculation checks</li>
+        <li>The conclusions are — or are not — sensitive to the uncertain inputs</li>
+      </ul>
+
+      <h2 class="h-subsection mt5">What validation adds</h2>
+      <p class="body mt3">Validation compares prediction against something independent: a component test, field measurements, strain data, vibration response, operating behaviour. The comparison is only meaningful if the intended use is stated first. A model validated for trend prediction has not thereby been validated for absolute life prediction.</p>
+
+      <div class="note note--amber mt4"><strong>What neither can establish:</strong> that the model answers a question nobody defined. Verification and validation confirm fitness for a stated use — they cannot tell you whether the use itself was the right one.</div>
+
+      <h2 class="h-subsection mt5">Confidence is graded, not binary</h2>
+      <p class="body mt3">An evidence ladder makes this explicit: assumed input, calculated result, simulation result, measured result, validated result, released design. Confidence increases as independent evidence increases — and not every project needs to reach the last rung. Stating where a result actually sits is part of the engineering.</p>
+
+      <blockquote class="pull mt4">A model is trustworthy when its limits are as well documented as its results.</blockquote>
+
+      <p class="caption mt5">Related terms: <a href="glossary.html#verification">verification</a>, <a href="glossary.html#validation">validation</a>, <a href="glossary.html#sensitivity-study">sensitivity study</a>, <a href="glossary.html#test-correlation">test–analysis correlation</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--band">
+  <div class="wrap">
+    <div class="rel-next">
+      <span class="eyebrow">Related</span>
+      <h2 class="h-section">Continue reading</h2>
+      <div class="rel-grid">
+        <a href="why-fea-results-can-be-misleading.html"><span>Analysis</span><strong>Why FEA results can be misleading</strong></a>
+        <a href="when-nonlinear-analysis-is-needed.html"><span>Methods</span><strong>When nonlinear analysis is necessary</strong></a>
+        <a href="fea-model-review.html"><span>Service</span><strong>Independent FEA model review</strong></a>
+        <a href="case-studies.html"><span>Evidence</span><strong>How the studies are labelled</strong></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--dark">
+  <div class="wrap">
+    <span class="eyebrow">Next step</span>
+    <h2 class="h-section">Does your model need to survive a challenge?</h2>
+    <p class="body mt4" style="color:#9AA1A7;max-width:720px">If a result will be used for a decision with technical consequences, an independent review establishes what it supports before the decision is made rather than after.</p>
+    <div class="btn-row">
+      <a class="btn btn--primary" href="contact.html#intake-form">Discuss a Model</a>
+      <a class="btn btn--secondary" href="mailto:consult@konxis.com">Email Konxis</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="wordmark" href="index.html">
+          <img class="wordmark__mark" src="assets/konxis-mark.svg" width="36" height="36" alt="">
+          <span class="wordmark__text">Konxis<small>Engineering</small></span>
+        </a>
+        <p class="footer__tagline">Mechanical product development, design and engineering analysis.</p>
+        <p class="footer__tagline">Ahmedabad, India · Working across India.</p>
+        <ul class="footer__contact">
+          <li><a href="mailto:consult@konxis.com">consult@konxis.com</a></li>
+          <li><a href="https://www.linkedin.com/in/konxis-engineering-and-consultants-282970450" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="product-development.html">Product development</a></li>
+          <li><a href="design-consultancy.html">Design consultancy</a></li>
+          <li><a href="manufacturing-problem-solving.html">Manufacturing problem solving</a></li>
+          <li><a href="critical-parts-development.html">Critical parts development</a></li>
+          <li><a href="structural-analysis.html">Structural &amp; nonlinear FEA</a></li>
+          <li><a href="fatigue-analysis.html">Fatigue &amp; structural life</a></li>
+          <li><a href="vibration-analysis.html">Vibration &amp; dynamics</a></li>
+          <li><a href="fea-model-review.html">FEA model review</a></li>
+          <li><a href="mechanical-failure-analysis.html">Failure &amp; root-cause analysis</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Industries</h4>
+        <ul>
+          <li><a href="industrial-equipment-analysis.html">Industrial equipment</a></li>
+          <li><a href="automotive-structural-analysis.html">Automotive &amp; mobility</a></li>
+          <li><a href="aerospace-structural-analysis.html">Aerospace structures</a></li>
+          <li><a href="heavy-equipment-analysis.html">Heavy equipment &amp; energy</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="case-studies.html">Case studies</a></li>
+          <li><a href="insights.html">Insights</a></li>
+          <li><a href="glossary.html">Glossary</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="footer__legal">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Engagement</a>
+        <span>© 2026 Konxis Engineering</span>
+      </div>
+    </div>
+
+    <p class="footer__note">All information exchanged in connection with an enquiry is treated as confidential and is not disclosed to third parties without consent. Case studies are labelled by evidence status: synthetic studies and literature-informed reconstructions use illustrative inputs and are not presented as completed client results. Konxis provides engineering design, development and analysis support; it is not a certification or regulatory authority.</p>
+  </div>
+</footer>
+
+</body>
+</html>
